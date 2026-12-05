@@ -43,5 +43,21 @@
   "celzero/rethink-app": "2026-12-05",
   "SimplifyJobs/Summer2027-Internships": "2026-12-05",
   "frappe/hrms": "2026-12-05",
-  "tokio-rs/tokio": "2026-12-05"
+  "tokio-rs/tokio": "2026-12-05",
+  "reflex-dev/reflex": "2026-12-05",
+  "open-quantum-safe/liboqs": "2026-12-05",
+  "helix-editor/helix": "2026-12-05",
+  "traefik/traefik": "2026-12-05",
+  "ente/ente": "2026-12-05",
+  "tursodatabase/libsql": "2026-12-05",
+  "k3s-io/k3s": "2026-12-05",
+  "mui/material-ui": "2026-12-05",
+  "ajeetdsouza/zoxide": "2026-12-05",
+  "crowdsecurity/crowdsec": "2026-12-05",
+  "f3d-app/f3d": "2026-12-05",
+  "microsoft/playwright": "2026-12-05",
+  "sandialabs/wiretap": "2026-12-05",
+  "maplibre/maplibre-gl-js": "2026-12-05",
+  "sindresorhus/awesome": "2026-12-05",
+  "Devolutions/UniGetUI": "2026-12-05"
 }
