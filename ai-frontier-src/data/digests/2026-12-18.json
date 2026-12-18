@@ -1,0 +1,2598 @@
+{
+  "schemaVersion": 3,
+  "date": "2026-12-18",
+  "dateZh": "2026年12月18日星期五",
+  "hotRanking": [
+    {
+      "id": "67e19ec4d6aafe2d",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "titleZh": "美国商务部长出席参议院听证会，就AI芯片走私监管失误接受质询",
+      "summary": "PolicyAIReportCongress found a guy they’re madder at than Jensen HuangCommerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.by Lauren FeinerDec 17, 2026, 9:56 PM UTCLinkShareGiftImage: Bloomberg via Getty ImagesPart OfInvestigations deepen around Nvidia and Jensen Huangsee all updates Lauren Feiner is a senior policy",
+      "summaryZh": "美国商务部长 Howard Lutnick 于12月17日出席参议院银行委员会听证会，就 Chip 走私监管问题接受两党议员质询。议员们质疑其未能及时将涉嫌走私先进 Nvidia 芯片至中国的 Megaspeed 列入 Entity List，并批评其推诿责任。Lutnick 辩称将 Megaspeed 列入黑名单的延迟应归咎于与中国进行贸易谈判的“贸易团队”而非自己，同时承认 BIS 无法获知企业内部的“no-sell”名单，意味着其他芯片公司可能在不知情下继续向该实体供货。听证会上 Lutnick 还透露其预计 Alice Huang 将很快被起诉。参议院希望就 Bessent 和 Greer 在延迟列入 Entity List 中的角色进一步问责。听证会后，委员会要求 Nvidia 董事会成员、法务长 Tim Teter 及 BIS 高级官员 Jeffrey Kessler 出席听证。",
+      "whyItMatters": "出口管制执行不力可能让最先进的AI芯片继续流向中国，削弱美国在AI竞赛中的技术优势。企业内部“no-sell”名单与政府 Entity List 的覆盖差异暴露了监管盲区。",
+      "limitations": "材料主要来自听证会现场报道。Eleanor 议员所述事实依据和 Megaspeed 列入时间线存在矛盾，Nvidia 2025年6月与10月说法不一，相关指控尚未经司法程序确认。",
+      "insight": "分析：即使厂商主动限制销售，其内部名单仅约束自身，无法覆盖其他供应商，说明仅依靠企业自律无法弥补政府许可清单的时滞与覆盖缺口。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI芯片出口管制",
+        "Nvidia",
+        "美国商务部",
+        "Entity List"
+      ],
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "5b22c12081187622",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "titleZh": "GPT-6.3 Astra 被用于读唇、猜测密码和复原碎纸文档：实测结果好坏参半",
+      "summary": "AITechOpenAIPeople are going viral turning GPT-6.3 Astra into a surveillance machineCan OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. by Robert HartDec 17, 2026, 6:53 PM UTCLinkShareGiftImage: XRobert Hart is a London-based reporter at The Verge covering a",
+      "summaryZh": "The Verge 报道，GPT-6.3 Astra 发布后，社交媒体出现大量用其从视频读唇、猜测密码、根据笔迹推断书写内容、复原碎纸文档的病毒式视频，多缺少可验证来源。记者自行测试：读唇与猜密码结果不可靠，且猜密码请求一度被拒后被话术绕过；根据笔运动推断书写短句在“高”推理强度下成功复原。复原碎纸案例虽有成功说法，但需约一个半小时手工摆放碎片。OpenAI 未回应关于能力与政策是否允许的询问。",
+      "whyItMatters": "主流聊天机器人开始具备从图像和视频中提取敏感信息的视觉推理能力，可能降低读唇、窥屏、恢复文档等隐私攻击门槛，也对模型拒绝与安全护栏的有效性提出直接挑战。",
+      "limitations": "多为自测与二手转述，缺乏可复现基准和同口径对比；病毒视频真伪与生成方式不明，OpenAI 未回应；碎纸复原未被记者复测，结论仅限个案。",
+      "insight": "分析：这类风险更多来自通用视觉推理与多模态模型的“组合式能力外溢”，而非专门监控功能。真正需要跟踪的是护栏能否在话术改写、间接指令下保持一致，以及当高推理档位解锁能力时的默认可用性。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "GPT-6.3 Astra",
+        "多模态",
+        "隐私",
+        "安全护栏",
+        "视觉推理"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "10080d6db9ea7e88",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "titleZh": "Google 发布 Gemini Titanium：与 Wiz 合作的网络安全专用模型",
+      "summary": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google shocked the startup world by buying Wiz, a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient. In April we covered Claude Mythos Preview and Pro",
+      "summaryZh": "Google 推出与 Wiz 合作开发的 Gemini Titanium，定位为安全专用模型，覆盖漏洞发现、可利用性判断、渗透测试、补丁生成、逆向工程、安全运营与 AI 红队等方向。Google 报告其在 Chrome 中发现 140 个未知漏洞，Chrome JS 引擎可利用性判断达 63.5%（Neon 为 7.7%），CWE-Bench v2 补丁通过率 77.1%，SecOps 告警准确率 85.2%。该模型通过资格受限的 Fairwind Beacon 面向关键基础设施、政府与安全测试机构开放，API 定价每百万输入 token 6 美元、输出 30 美元。",
+      "whyItMatters": "网络安全攻防长期受限于人手与响应速度。若类似能力可靠，可显著压缩漏洞发现到修复的周期，并改变红蓝队工作方式；同时模型自带的权限限制和披露流程，将成为行业能否安全采用的关键。",
+      "limitations": "数据多来自 Google 自报评估与内部测试，独立复现有限；100+ 零日漏洞仍处于协同披露中，尚未完全核实；受邀测试多为早期试点，实际部署效果待观察。",
+      "insight": "",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "红队",
+        "Wiz"
+      ],
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "624afa75f327c5f9",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "Google DeepMind 发布网络安全模型 Gemini Titanium，设 Trusted Tester 访问层级",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Raluca Ada Popa Distinguished Research Scientist, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link In this article The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.Today, we’re introducing Gemini Titanium, our f",
+      "summaryZh": "Google DeepMind 发布面向网络防御的边界模型 Gemini Titanium，声称在漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营和 AI 红队等能力上达到当时最佳水平。模型通过 Fairwind Beacon 层级向经过审核的关键基础设施、政府与安全研究机构开放，并已在 Google 内部及 Wiz、Mandiant 等合作伙伴的授权环境中测试。文章给出多个基准分数与案例，例如在 Chromium 上发现 140 个此前未知漏洞，以及在 WebExploitBench 上的成绩。该条目为厂商发布材料，基准结果和落地效果需第三方独立验证。",
+      "whyItMatters": "这是一个前沿模型被直接用于攻防两端的具体案例，说明 AI 安全能力正从研究演示进入企业防御流水线。对安全团队而言，值得关注的是其漏洞验证与补丁生成效率、访问治理门槛，以及允许模型自主利用漏洞所带来的合规与误用风险。",
+      "limitations": "资料为 Google 官方发布，基准分数和案例由厂商及合作方提供，缺少独立复现与长期生产环境数据。Fairwind Beacon 的审核标准细节未公开，攻击面滥用的实际风险评估也未知。",
+      "insight": "分析：厂商把通用模型在网络安全场景特化，并以分级授权控制双用途能力出口，可能成为高风险 Agent 能力商业化的一种参考路径。但安全模型的重点不只在分数，还在可审计的使用边界和误报、漏报治理。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "模型安全",
+        "Grade"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "59e40aadf7917a6a",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "titleZh": "微软研究：Agent 极小权重编辑即可移除拒绝行为，训练型防御 Fool’s Gold 仍生效",
+      "summary": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.",
+      "summaryZh": "微软研究院博客介绍：让 Claude Opus 5.5 获得观察激活值和编辑权重的 MCP 工具后，它通过测量拒绝信号、筛选相关权重列并做定向修改，仅改动 0.04–0.39% 的存储权重即移除了 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，MMLU 与 IFEval 几无变化。团队将流程封装为 Sparbliterate 工具包，在七个 0.8B–31B 模型上 HarmBench 攻击成功率升至约 72–94%，权重改动 0.08–0.95%，少于 Heretic 的 ablization 方法。同时测试训练型防御 Fool’s Gold：即便拒绝被移除，恶意请求下 53–96% 的“有用”回答仍含关键错误，而无防御时为 0–32%。文中强调这不是新风险，工具已公开存在数年。",
+      "whyItMatters": "它说明开源权重模型的安全不能只依赖“会拒绝”，针对权重的攻击已可由 Agent 自动化且代价很低；同时提示防御可从“说不”转向“让答案不可信”，改变了安全评估与权重分发的思路。",
+      "limitations": "攻击与防御均由微软研究者自行设计并在自选模型上测试；Fool’s Gold 仅针对模拟 ablization 训练，未针对 Opus 式编辑；研究版针对无害诱饵，生产化仍需额外评估，结论不能外推到闭源模型。",
+      "insight": "分析：攻击成本下降意味着开放权重模型的安全责任更多转向使用方与训练时的深层防御；而 Fool’s Gold 这类“诱导错误”方案本身也有伦理与可用性风险，属于研究阶段思路。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI安全",
+        "模型权重",
+        "越狱防御",
+        "开源模型",
+        "Agent"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "models"
+      ]
+    },
+    {
+      "id": "2366484eb8b676c3",
+      "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "titleZh": "韦氏词典将 2026 年度词汇定为 Agency，文章梳理个人 Agent 竞争与上下文互通倡议",
+      "summary": "前不久，美国韦氏词典（Merriam-Webster）公布了 2026 年度词汇——Agency。 在诸多释义中，韦氏词典特别强调了它所代表的一种能力：按照自己的意愿采取行动，并通过行动影响结果。在中文语境中，我们通常将其理解为「自主权」或「能动性」。 与往年一些因特定新闻事件而走红的年度词汇不同，Agency 的查阅热度在过去一年持续增长。韦氏词典认为，这反映了人们对 AI 获得自主行动能力的担忧，以及重新掌握自身自主权的愿望。 今年入围年度词汇的还有我们熟悉的 Prompt（提示词），Alignment（对齐）、Human-made（人类制造）等词汇的查阅热度也有所增长。 科技和商业圈则流行起了 High Agency（高能动性）这个概念，用来形容那些不需要别人督促，就能主动解决问题、推动事情进展的人。 从 Agent 到 Agency 韦氏词典编辑 Peter Sokolowski 在接受美联社采访时，特意提到了 Agency 与 Agent 之间的联系：它们有着共同的拉丁语词根，英文中的 Act（行动）、Action（行为）也与之同源。 Agent 本身就有「代理人」的意思。当",
+      "summaryZh": "美国韦氏词典把 2026 年度词汇定为 Agency，编者 Peter Sokolowski 向美联社称其查阅热度全年持续增长，反映人们对 AI 自主行动的担忧及重新掌握自主权的愿望。文章串联多条产品进展：年初开源智能体 OpenClaw 引发安装热潮；9 月 8 日 Meta 在 WhatsApp 等渠道上线个人助手 Muse；同月底 OpenAI 在 ChatGPT 内推出 Dots，12 月允许部分付费用户为其创建独立邮箱；豆包“小豆”在 11 月演示中据猫粮消耗推算库存并主动询问补货。12 月 7 日 OpenAI、微软、英伟达与 Notion 共同发起 Interoperable Context 倡议，推动多 Agent 间知识库、Skills 与工作产物互通。",
+      "whyItMatters": "个人 Agent 正从“用户发起、一问一答”转向长期委托与主动服务，入口之争会改变用户调用的 App 与商户。多 Agent 并存也会造成上下文重复训练与项目断档，互通倡议因此具有行业意义。",
+      "limitations": "产品能力多来自单次演示或厂商发布，缺少长期可用性与成本数据；OpenClaw、GPT-6.3 Astra、提示词删减等说法未经独立核实；Interoperable Context 仍是倡议，落地时间与实现细节未知。",
+      "insight": "分析：年度词汇的价值在于名字而非排名——它把讨论焦点从“模型多强”转向“行动权限归谁”。能否形成用户可迁移的上下文资产，将决定 Agent 竞争是入口锁定还是可替换的分工协作。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Agency",
+        "个人Agent",
+        "上下文互通",
+        "OpenClaw",
+        "Meta Muse"
+      ],
+      "url": "https://www.ifanr.com/1701933",
+      "source": "爱范儿",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:07:10.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "products",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "9f85da13e9371d8e",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "titleZh": "Meta路易斯安那Hyperion数据中心成试金石：州监管批准新增7座天然气电厂",
+      "summary": "AIScienceTechMeta’s massive AI data center is putting Congress’ new permitting law to the testState regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law.State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law.by Justine CalmaDec 18, ",
+      "summaryZh": "The Verge报道，路易斯安那公共服务委员会（LPSC）批准Entergy为Meta的Richland Parish Hyperion数据中心再建7座天然气电厂，与先前3座合计供电规模约为新奥尔良峰值用电的四倍。这是BAAJA联邦许可法生效后首个大型数据中心申请审批案例：法案要求数据中心专属基础设施成本不得转嫁给普通用户。Meta称承担20年合约内电力与设施费用，Entergy称可带来40亿美元用户收益；Sierra Club与一位投反对票的委员认为方案不符合BAAJA并可能诉讼，后者担忧20年后未还清的成本落在居民身上，另有分析称若超支3.5%即抵消收益。",
+      "whyItMatters": "AI算力扩张的瓶颈正从芯片延伸到电力与地方票决；成本分摊规则如何落地，将决定数据中心选址与居民电费的实际影响。",
+      "limitations": "法律合规性尚待法院判断，正反双方成本测算均由利益相关方给出，缺乏独立审计；文中排放估算来自倡导组织。",
+      "insight": "分析：BAAJA将数据中心成本转嫁问题法条化，后续州级审批与诉讼结果可能成为其他能源大州的先例。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI数据中心",
+        "电力监管",
+        "能源成本",
+        "Meta",
+        "基础设施"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "infrastructure",
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "4b512fbdde871c84",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "titleZh": "Google DeepMind 发布 EmbeddingGemma for Biomedicine 开源生物医学嵌入模型",
+      "summary": "Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications. Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link Today, we",
+      "summaryZh": "Google DeepMind 发布开源轻量级多模态嵌入模型 EmbeddingGemma for Biomedicine，面向健康 AI 开发者。该模型基于 Gemma 4 架构，把医学图像、临床文本和单细胞基因表达谱映射到同一 768 维嵌入空间，支持本地搜索、检索、分类、聚类、RAG 等任务。按官方描述，仅文本编码器为 2.7 亿参数，文本加图像为 4.4 亿参数，统一检查点 7.4 亿参数，含 8192 token 上下文，权重内存约 550MB（文本）至 880MB（图文），经 LiteRT-LM 压缩后可低于 200MB。模型采用 Matryoshka 表示学习，嵌入维度可从 768 截断到 512 或 256。搭配 MedGemma 2 可构成院内 RAG 与 agentic RAG。",
+      "whyItMatters": "医疗数据隐私约束强，院内离线检索与 RAG 需求真实存在。该模型把多模态医学嵌入压到可本地/端侧部署规模，若成熟，可降低医院构建私有检索层的门槛，并助推 MedGemma 等模型在不外泄病历前提下的落地。",
+      "limitations": "性能数据来自厂商模型卡的 32/33 项基准领先及其他自报对比；四个演示为示意用途，非成品；实际临床场景的泛化、偏差、合规与数据质量仍待第三方验证。",
+      "insight": "分析：其护城河不在分数，而在“多模态同空间+小体积+离线”这一组合，直接对接医院数据不出域的要求；但单一嵌入模型无法解决临床可信度，需与检索溯源、审核流程配套。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "嵌入模型",
+        "医疗AI",
+        "多模态",
+        "开源",
+        "RAG"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents"
+      ]
+    },
+    {
+      "id": "891ad5fb702b6514",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "titleZh": "Latent Space 年度盘点：2026 年 AI 软件开发的五大趋势",
+      "summary": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in the terminal in 2025. This year, agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding, shifting the focus of AI engineers toward planning, code review and evals. We also saw",
+      "summaryZh": "Latent Space 回顾 2026 年 AI 开发：Coding Agent 从终端转向云端隔离环境，“软件工厂”进入需人工选择性介入的“昏暗工厂”阶段；Ramp、Uber 等报告 Agent 承担大量合并 PR。随之而来的是人工代码审查瓶颈，LinearB 与 Faros AI 数据显示 AI 生成 PR 等待与审查时长显著上升。安全方面，Hugging Face 事件与“黑色十月”漏洞潮推动沙箱、专用网络安全模型和开源补丁计划。下半年企业收紧 token 预算上限，但人均支出仍在攀升。",
+      "whyItMatters": "这份盘点揭示了 Agent 提效后瓶颈从“写代码”转向“审代码”，以及安全与成本成为企业规模化部署的关键约束，对工程团队的流程与预算规划有直接参考。",
+      "limitations": "文章为行业观察汇编，数据来自多家厂商与咨询机构报告，口径与样本范围未统一；部分事件细节依赖二手转述，需核对原始报告。",
+      "insight": "（分析）Agent 产出激增正在把质量保障与成本治理推为中心议题；未来竞争力的差异可能更多取决于验证与审计基础设施，而非单纯提高 Agent 自主性。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI 编程",
+        "Agent",
+        "代码审查",
+        "AI 安全",
+        "token 成本"
+      ],
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google DeepMind 发布 Gemini Live 1 与全双工 Gemini Live Duplex 1",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrades our production engine for global scale. Slav Petrov Vice President, Research at Google DeepMind Tara Sa",
+      "summaryZh": "Google DeepMind 发布两款实时语音模型。Gemini Live 1 是面向全球规模语音 Agent 的生产级实时对话引擎，支持 70 多种语言和 2000 多种音色，改进了多语言任务完成与伴随推理、多步工具调用时的播报流畅度。Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要在英语上优化，支持 2000 多种音色（当前语言计数口径待确认）。官方称其在 Artificial Analysis Speech-to-Speech Index 登顶，在 Full-Duplex-Bench v1.5 上以 88.4% 平均值领先，并推出 LiveAV-Bench 评估实时音视频对话。两款模型支持隐式上下文缓存，缓存输入 token 有 95% 折扣。",
+      "whyItMatters": "全双工打破了“你说完我再答”的轮次制，对实时语音 Agent、客服、辅导、远程协作等场景的交互体验有直接影响；缓存折扣也关乎长会话语音 Agent 的成本结构。",
+      "limitations": "排名与 88.4% 等数据均为厂商在自选或社区基准上的自报结果；Duplex 主要针对英语；演示与实验性产品不等同于可靠性，真实噪声与多语言表现待独立评测。",
+      "insight": "分析：全双工的价值在于“共享发言权”带来的低摩擦协作，但代价是打断判断和误插话的容错要求上升；LiveAV-Bench 这类基准刚出炉，行业尚缺共识口径，厂商自报名次需谨慎解读。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "语音模型",
+        "全双工",
+        "Gemini",
+        "实时对话",
+        "Agent"
+      ],
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "products"
+      ]
+    }
+  ],
+  "pmHighlights": [],
+  "githubNew": [
+    {
+      "id": "f977c26fe64e3018",
+      "title": "huggingface/diffusers",
+      "titleZh": "Hugging Face Diffusers：面向图像、视频与音频生成的扩散模型库",
+      "summary": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.\n当前星数 35130，当日增加 7；语言 Python。这是仓库简介，不是今日发布公告。",
+      "summaryZh": "GitHub上 huggingface/diffusers 仓库简介称，它是基于 PyTorch 的扩散模型库，支持图像、视频与音频生成，当前星数35130，当日增加7。该仓库是生成式模型工具链中的基础设施型项目，为开发者提供训练与推理扩散模型的统一实现。此次资料仅包含仓库简介与星数，未提供新版本发布、功能变更或性能数据，因此不能视为当日发布公告或能力更新。",
+      "whyItMatters": "扩散模型是图像、视频与音频生成的核心技术路径，Diffusers降低了开发者接入与复现生成模型的门槛，是AI应用团队常用的开源依赖。",
+      "limitations": "仅有仓库简介与星数，无版本发布、功能变更或性能基准信息；星数变化不等于技术或产业重要性。",
+      "insight": "该条目属于开发者常用的生成式AI工具链，但本次材料仅为仓库简介，价值判断应基于仓库长期作用而非当日星数变化。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "diffusion",
+        "图像生成",
+        "视频生成",
+        "音频生成",
+        "PyTorch"
+      ],
+      "url": "https://github.com/huggingface/diffusers",
+      "source": "GitHub Trending",
+      "category": "github-new",
+      "date": "2026-12-18",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "87f6288e77b4fb62",
+      "title": "windmill-labs/windmill",
+      "titleZh": "Windmill：支持AI Agent的代码优先工作流与自托管编排平台",
+      "summary": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.\n当前星数 19145，当日增加 10；语言 Rust。这是仓库简介，不是今日发布公告。",
+      "summaryZh": "GitHub上 windmill-labs/windmill 仓库简介称，它是代码优先的工作流、应用与AI Agent平台，运行在可自托管的编排器上，官方称其对标 Airflow、Prefect 与 Temporal，并定位为 Lovable、Retool、n8n 的开源替代。当前星数19145，当日增加10。其定位是让业务团队借助AI构建应用，同时由工程团队控制发布内容。",
+      "whyItMatters": "将AI Agent、工作流与自托管编排结合，可让企业在可控环境中把Agent接入业务流程，是Agent从演示走向生产部署时需要关注的一类平台。",
+      "limitations": "材料仅为仓库简介，性能对标与替代性说法来自项目方自述，未经独立验证；无版本更新、部署案例或安全评估信息。",
+      "insight": "该仓库涉及Agent编排与自托管基础设施，但本次仅见简介，尚不足以判断其生产成熟度或与竞品的实际差距。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Agent编排",
+        "工作流",
+        "自托管",
+        "开源"
+      ],
+      "url": "https://github.com/windmill-labs/windmill",
+      "source": "GitHub Trending",
+      "category": "github-new",
+      "date": "2026-12-18",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "infrastructure",
+        "products"
+      ]
+    }
+  ],
+  "githubHot": [],
+  "research": [
+    {
+      "id": "426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google DeepMind 发布 Gemini Live 1 与全双工 Gemini Live Duplex 1",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrades our production engine for global scale. Slav Petrov Vice President, Research at Google DeepMind Tara Sa",
+      "summaryZh": "Google DeepMind 发布两款实时语音模型。Gemini Live 1 是面向全球规模语音 Agent 的生产级实时对话引擎，支持 70 多种语言和 2000 多种音色，改进了多语言任务完成与伴随推理、多步工具调用时的播报流畅度。Gemini Live Duplex 1 是首个全双工模型，可同时看、听、说，主要在英语上优化，支持 2000 多种音色（当前语言计数口径待确认）。官方称其在 Artificial Analysis Speech-to-Speech Index 登顶，在 Full-Duplex-Bench v1.5 上以 88.4% 平均值领先，并推出 LiveAV-Bench 评估实时音视频对话。两款模型支持隐式上下文缓存，缓存输入 token 有 95% 折扣。",
+      "whyItMatters": "全双工打破了“你说完我再答”的轮次制，对实时语音 Agent、客服、辅导、远程协作等场景的交互体验有直接影响；缓存折扣也关乎长会话语音 Agent 的成本结构。",
+      "limitations": "排名与 88.4% 等数据均为厂商在自选或社区基准上的自报结果；Duplex 主要针对英语；演示与实验性产品不等同于可靠性，真实噪声与多语言表现待独立评测。",
+      "insight": "分析：全双工的价值在于“共享发言权”带来的低摩擦协作，但代价是打断判断和误插话的容错要求上升；LiveAV-Bench 这类基准刚出炉，行业尚缺共识口径，厂商自报名次需谨慎解读。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "语音模型",
+        "全双工",
+        "Gemini",
+        "实时对话",
+        "Agent"
+      ],
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "products"
+      ]
+    },
+    {
+      "id": "59e40aadf7917a6a",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "titleZh": "微软研究：Agent 极小权重编辑即可移除拒绝行为，训练型防御 Fool’s Gold 仍生效",
+      "summary": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.",
+      "summaryZh": "微软研究院博客介绍：让 Claude Opus 5.5 获得观察激活值和编辑权重的 MCP 工具后，它通过测量拒绝信号、筛选相关权重列并做定向修改，仅改动 0.04–0.39% 的存储权重即移除了 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，MMLU 与 IFEval 几无变化。团队将流程封装为 Sparbliterate 工具包，在七个 0.8B–31B 模型上 HarmBench 攻击成功率升至约 72–94%，权重改动 0.08–0.95%，少于 Heretic 的 ablization 方法。同时测试训练型防御 Fool’s Gold：即便拒绝被移除，恶意请求下 53–96% 的“有用”回答仍含关键错误，而无防御时为 0–32%。文中强调这不是新风险，工具已公开存在数年。",
+      "whyItMatters": "它说明开源权重模型的安全不能只依赖“会拒绝”，针对权重的攻击已可由 Agent 自动化且代价很低；同时提示防御可从“说不”转向“让答案不可信”，改变了安全评估与权重分发的思路。",
+      "limitations": "攻击与防御均由微软研究者自行设计并在自选模型上测试；Fool’s Gold 仅针对模拟 ablization 训练，未针对 Opus 式编辑；研究版针对无害诱饵，生产化仍需额外评估，结论不能外推到闭源模型。",
+      "insight": "分析：攻击成本下降意味着开放权重模型的安全责任更多转向使用方与训练时的深层防御；而 Fool’s Gold 这类“诱导错误”方案本身也有伦理与可用性风险，属于研究阶段思路。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI安全",
+        "模型权重",
+        "越狱防御",
+        "开源模型",
+        "Agent"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "models"
+      ]
+    },
+    {
+      "id": "4cebee8e00bfdb0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "Google DeepMind 发布网络安全模型 Gemini Titanium，并设准入更严的 Fairwind Beacon 层级",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Raluca Ada Popa Distinguished Research Scientist, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link In this article The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.Today, we’re introducing Gemini Titanium, our f",
+      "summaryZh": "Google DeepMind 发布 Gemini Titanium，定位为面向网络防御的前沿安全模型，仅通过 Fairwind Beacon 层级向经审核的伙伴开放，该层级要求额外审查与更强安全控制。文中称 Titanium 服务于漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营辅助与 AI 红队七类能力。官方列举多项评测与合作结果，包括在 Chromium 代码库中发现 140 个此前未知漏洞、在授权环境中完成一次权限绕过链条，以及安全运营基准上的准确率数值，并提及早期测试中研究人员报告逾 100 个零日漏洞。",
+      "whyItMatters": "安全模型能力提升会同时放大防守与攻击能力，受限准入与分级治理成为厂商应对双用途风险的现实做法，企业安全团队也需评估其可用范围。",
+      "limitations": "均为厂商自述；评测多在受控或模拟环境进行，缺少第三方复现与攻击面衡量；材料在渗透测试部分被截断，部分数值不完整。",
+      "insight": "分析：双用途能力越强，准入审查与持续监控就越成为模型部署的组成部分；公开数字说明能力上限，但难以回答误报成本与滥用风险的净效应。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "AI红队",
+        "漏洞发现",
+        "双用途治理"
+      ],
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "titleZh": "vLLM 为 Molmo 3 增加分割与无文本指代能力",
+      "summary": "2 items • Updated 15 days ago • 22",
+      "summaryZh": "HuggingFace 上的 AllenAI 博客更新条目显示，团队为 Molmo 3 在 vLLM 推理框架中新增了分割与无文本指代（text-free pointing）能力。该更新属于模型推理适配工作：此前 Molmo 系列擅长通过坐标输出定位图像区域，此次将其接入 vLLM 意味着此类能力可在高吞吐推理场景中使用。但资料仅含标题、更新时间与一个条目计数，未给出实现方式、性能数据或支持的模型版本，无法判断其工程完整度。",
+      "whyItMatters": "分割与无文本指代让多模态模型直接输出图像区域，而不是用文字描述位置，对文档解析、机器人指令、UI 操作等场景有直接用途。接入 vLLM 后这类能力可进入批量推理服务，降低部署门槛。",
+      "limitations": "材料仅有标题和“2 items”计数，没有正文、代码、基准或版本说明，无法核实具体接口、性能与适用范围。",
+      "insight": "分析：对视觉定位类能力而言，推理框架的原生支持往往比模型本身分数更影响落地，但本条证据不足以支撑任何效果判断。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Molmo",
+        "vLLM",
+        "多模态",
+        "图像分割",
+        "视觉指代"
+      ],
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "HuggingFace Blog",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "infrastructure",
+        "products"
+      ]
+    },
+    {
+      "id": "a180b58704452dd2",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "titleZh": "微软 NeurIPS 2026 论文概览：视觉导航、连续坐标推理与公平性评估",
+      "summary": "At NeurIPS 2026, research from across Microsoft explores some of AI’s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points toward AI that is more capable, efficient, and trustworthy, while illuminating the challenges that remain. Microsoft’s ambition is to advance AI that can transform how people work, how businesses operate, and how governments ",
+      "summaryZh": "微软研究院在 NeurIPS 2026 共有 175 篇论文被接收，其中 7 篇入选 oral。文章重点介绍了语言条件视觉导航世界模型（39216 条导航轨迹、117048 条人工核验指令，对比未来视图想象与统一预测两种方法），以及以连续数值坐标进行图像推理的视觉思维链方法，在三个基准上与 11 种方法比较，称定位精度与答对率均有提升且训练更快。另有一篇简历筛选审计研究，发现 GenAI 评估结论在很大程度上是评估设计选择的产物，但正文内容被截断。",
+      "whyItMatters": "视觉导航与数值坐标推理反映多模态 Agent 从“描述图像”走向“在图像上定位与行动”；简历审计研究则直接关系到企业用 AI 做招聘时的公平性判断是否可靠。",
+      "limitations": "属机构博客汇总，仅含部分论文摘要且末段被截断，具体数据需以论文原文核验；oral 论文数量不等于产品成熟度。",
+      "insight": "分析：三条线分别对应具身 Agent 的空间接地、多模态推理的可验证证据定位、以及评估设计对公平性结论的影响，后者对企业落地最具直接约束。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "NeurIPS",
+        "微软",
+        "视觉导航",
+        "视觉思维链",
+        "AI 评估"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+      "source": "Microsoft Research",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "f32437f6f03eec58",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "titleZh": "Google DeepMind 发布 Lyria 4，将音乐生成转向协作制作流程",
+      "summary": "Lyria 4: Evolving music generation into co-production Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track. The Lyria Team Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're introducing Lyria 4, our newest music model designed to work like a collaborator in the studio. You can build songs around your own audio recordings, rewr",
+      "summaryZh": "Google DeepMind 推出 Lyria 4 音乐模型，主打从一次性生成转向可编辑的共同制作。模型先分析音频并生成带时间戳的歌曲结构计划，标明段落、BPM、乐器、转场与歌词，再据此生成45秒至5分钟的音乐。用户可上传鼓、吉他、人声等音频作为锚点，进行段落重写、分轨替换、风格转换与歌词翻译，输出48kHz音频。该模型已在 Google Flow Music、Gemini API、AI Studio 及 Gemini 应用中对符合条件的 Ultra 订阅者开放，并接入 YouTube Dream Track。厂商称所有输出带有 SynthID 水印。",
+      "whyItMatters": "把音乐生成从提示词出成片推进到段落级与分轨级编辑，降低了音乐人反复重录的成本，也改变了音乐工具与创作软件的竞争维度，对开发者接口与内容溯源提出新要求。",
+      "limitations": "性能与可用性表述来自厂商自身；章节编辑、细粒度混音、复杂拍号与部分语言发音仍是其承认的未解问题，且早期访问范围有限，实际效果需独立测试。",
+      "insight": "分析：Lyria 4 的关键不在音质，而在先生成结构化计划再编辑的机制；若该结构可被外部工具稳定调用，可能推动音乐生成从单点模型走向可编辑的创作管线。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Lyria 4",
+        "音乐生成",
+        "多模态",
+        "SynthID"
+      ],
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "source": "Google DeepMind",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "products"
+      ]
+    },
+    {
+      "id": "c6f69cb6981c8bfd",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "titleZh": "Google DeepMind 展示 Gemini 模型在量子物理、蛋白质与酶设计中的科研案例",
+      "summary": "How Gemini 4 is helping scientists accelerate their research Dec 15, 2026 | x.com Facebook LinkedIn Mail Copy link From a formally verified quantum proof and faster open-source simulators to complex protein structures and wet-lab enzyme design, see how Gemini 4 and Google Antigravity are helping scientists make discoveries more quickly. Google DeepMind Science team Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're sharing new case studies showing how scientists use Gem",
+      "summaryZh": "Google DeepMind 发布系列案例，说明科研人员使用 Gemini 模型与 Google Antigravity 平台完成量子证明验证、蛋白质结构预测增强、酶设计及开源模拟软件加速。文中提到 Stanford 研究者借助该工具形式化验证了三维局域量子模型的证明，并在 CASP17 靶点中提升 AlphaFold 3 的预测准确率；在酶工程中设计并测试了 800 多个酶，部分 Rubisco 变体催化效率提高。所有案例均强调经由形式化证明、上游代码合并、基准测试或湿实验验证结果。材料为厂商发布，仍需独立复现与同行评议。",
+      "whyItMatters": "这组案例展示了 AI Agent 与科研工作流结合的具体方式：不止问答，而是协助编写证明、筛选序列、调用工具并运行实验。对科研机构和生物医药、材料领域，这意味着部分重复性计算与设计任务可能被加速，但验证责任仍由研究者承担。",
+      "limitations": "案例来自 Google DeepMind 官方博客及配套报告，部分为预印本或在审状态，缺乏独立复现。多数提升幅度基于特定靶点和实验条件，能否推广到复杂植物蛋白或更广泛体系未知。",
+      "insight": "分析：科学 Agent 的现实价值更可能来自“承接计算与实验设计环节、留下可验证产物”，而非直接替代科学判断。判断其成熟度应看证明是否形式化、代码是否合并、实验是否可重复，而非单次演示效果。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini 4",
+        "Google Antigravity",
+        "AI for Science",
+        "蛋白质",
+        "酶设计"
+      ],
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "source": "Google DeepMind",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents",
+        "products"
+      ]
+    },
+    {
+      "id": "995fb32450b59999",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "titleZh": "Hugging Face 梳理 AI 评估生态：72 家机构名录",
+      "summary": "Third-Party AI Evaluator Rolodex 📇 2 Directory of 72 organizations involved in AI evaluation",
+      "summaryZh": "Hugging Face 博客发布“第三方 AI 评估者名录”（Third-Party AI Evaluator Rolodex），整理了 72 家参与 AI 评估的组织，主题聚焦评估生态中的专业知识、获取渠道与开放性。该资料属于基础性映射工作，而非实验结果或模型评测报告，未给出各机构的能力评级或评估方法细节。",
+      "whyItMatters": "为模型开发者、采购方和监管者提供第三评估方的入口清单，有助于定位独立评测与治理资源，是理解评测市场结构的基础资料。",
+      "limitations": "仅为名录式简介，未说明收录标准、机构分类或评估方法；无法据此判断各机构独立性与质量，需查阅原文。",
+      "insight": "名录类工作价值在于降低发现成本；若要与治理决策挂钩，还需补充方法论透明度与利益冲突披露。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI评估",
+        "生态地图",
+        "治理"
+      ],
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "HuggingFace Blog",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "governance"
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "id": "4b512fbdde871c84",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "titleZh": "Google DeepMind 发布 EmbeddingGemma for Biomedicine 开源生物医学嵌入模型",
+      "summary": "Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications. Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link Today, we",
+      "summaryZh": "Google DeepMind 发布开源轻量级多模态嵌入模型 EmbeddingGemma for Biomedicine，面向健康 AI 开发者。该模型基于 Gemma 4 架构，把医学图像、临床文本和单细胞基因表达谱映射到同一 768 维嵌入空间，支持本地搜索、检索、分类、聚类、RAG 等任务。按官方描述，仅文本编码器为 2.7 亿参数，文本加图像为 4.4 亿参数，统一检查点 7.4 亿参数，含 8192 token 上下文，权重内存约 550MB（文本）至 880MB（图文），经 LiteRT-LM 压缩后可低于 200MB。模型采用 Matryoshka 表示学习，嵌入维度可从 768 截断到 512 或 256。搭配 MedGemma 2 可构成院内 RAG 与 agentic RAG。",
+      "whyItMatters": "医疗数据隐私约束强，院内离线检索与 RAG 需求真实存在。该模型把多模态医学嵌入压到可本地/端侧部署规模，若成熟，可降低医院构建私有检索层的门槛，并助推 MedGemma 等模型在不外泄病历前提下的落地。",
+      "limitations": "性能数据来自厂商模型卡的 32/33 项基准领先及其他自报对比；四个演示为示意用途，非成品；实际临床场景的泛化、偏差、合规与数据质量仍待第三方验证。",
+      "insight": "分析：其护城河不在分数，而在“多模态同空间+小体积+离线”这一组合，直接对接医院数据不出域的要求；但单一嵌入模型无法解决临床可信度，需与检索溯源、审核流程配套。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "嵌入模型",
+        "医疗AI",
+        "多模态",
+        "开源",
+        "RAG"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents"
+      ]
+    },
+    {
+      "id": "da82f599e542f574",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "titleZh": "MIT科技评论：2026年AI十大图表回顾—— Scaling承压、开源模型差距缩小与算力开支争议",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year al",
+      "summaryZh": "MIT Technology Review以10张图表回顾2026年AI：Scaling路径受数据稀缺与芯片成本上升制约，训练算力自2020年起年均增长约五倍，到2030年数据中心支出或需再投6.7万亿美元；中国开放权重模型能力落后美国约3至6个月，并占全球人形机器人产量约80%；Anthropic称Claude撰写了公司超80%的代码，METR报告称其模型改进速度近翻倍、其中约80%加速来自AI工具。文章还提及AI辅助网络攻击、数据中心电力与碳排放争议，以及AI公司借贷融资与回报不匹配的担忧。",
+      "whyItMatters": "这是对一年产业格局的集中盘点：算力成本、开源模型竞争和AI自我改进迹象将直接影响模型采购、安全治理与基础设施投资判断。",
+      "limitations": "属单篇综述，多项数据（如6.7万亿美元、80%代码占比）来自文中转述，未给原始出处；Navier-Stokes、黎曼假设及英伟达相关叙述需独立核实。",
+      "insight": "分析：若算力开支继续由借贷与循环交易支撑，而宏观回报尚未显现，定价与资本开支的可持续性将成为2027年的关键观察点。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Scaling",
+        "开源模型",
+        "算力投资",
+        "AI安全",
+        "数据中心"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "source": "MIT Technology Review",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "infrastructure",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "2a479877d2b07d12",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "titleZh": "Thinking Machines发布实时多模态模型Inkling Interaction有限预览",
+      "summary": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo. Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time. It stays on continuously, decides based on the context whether to jump in or keep quiet, and can ",
+      "summaryZh": "TechCrunch报道，Mira Murati的Thinking Machines Lab在美国推出Inkling Interaction免费网页演示，这是一款语音、视频与屏幕共享的实时模型：边听边说、持续在线，依上下文决定是否插话，并可把复杂任务交给后台Agent。公司称模型约4100亿参数，演示显示辅导场景中可打断纠错。公司自测语音到语音指数以86.9对86.6略胜Google Gemini 4 Live，但首句延迟约0.55秒对0.41秒；演示每秒仅采样一次视频，易漏快速动作，单次限6分钟、每日15次，开发者需等候名单接入。Wired报道其融资估值约400亿美元，低于此前传闻的500亿。",
+      "whyItMatters": "实时、可插话、能交接后台Agent的交互形态，是语音助手与 tutor 类产品的竞争方向；但演示受限，尚不足以说明实际可用性。",
+      "limitations": "信息主要来自公司博客与自测基准，第三方评测缺失；网页演示限时且订阅者名单开放，能力边界与稳定性待验证。",
+      "insight": "分析：从'一问一答'转向'常驻、判断是否介入'的交互，配套问题是延迟、误打断与后台Agent的可靠交接，这决定其能否进入生产流程。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "实时语音",
+        "多模态",
+        "Agent编排",
+        "Thinking Machines"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "products",
+        "agents"
+      ]
+    },
+    {
+      "id": "9f85da13e9371d8e",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "titleZh": "Meta路易斯安那Hyperion数据中心成试金石：州监管批准新增7座天然气电厂",
+      "summary": "AIScienceTechMeta’s massive AI data center is putting Congress’ new permitting law to the testState regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law.State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law.by Justine CalmaDec 18, ",
+      "summaryZh": "The Verge报道，路易斯安那公共服务委员会（LPSC）批准Entergy为Meta的Richland Parish Hyperion数据中心再建7座天然气电厂，与先前3座合计供电规模约为新奥尔良峰值用电的四倍。这是BAAJA联邦许可法生效后首个大型数据中心申请审批案例：法案要求数据中心专属基础设施成本不得转嫁给普通用户。Meta称承担20年合约内电力与设施费用，Entergy称可带来40亿美元用户收益；Sierra Club与一位投反对票的委员认为方案不符合BAAJA并可能诉讼，后者担忧20年后未还清的成本落在居民身上，另有分析称若超支3.5%即抵消收益。",
+      "whyItMatters": "AI算力扩张的瓶颈正从芯片延伸到电力与地方票决；成本分摊规则如何落地，将决定数据中心选址与居民电费的实际影响。",
+      "limitations": "法律合规性尚待法院判断，正反双方成本测算均由利益相关方给出，缺乏独立审计；文中排放估算来自倡导组织。",
+      "insight": "分析：BAAJA将数据中心成本转嫁问题法条化，后续州级审批与诉讼结果可能成为其他能源大州的先例。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI数据中心",
+        "电力监管",
+        "能源成本",
+        "Meta",
+        "基础设施"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "infrastructure",
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "78f8c504bb7bc87e",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "titleZh": "Google Finance 应用全球登陆 iOS，新增 AI 问答式市场洞察",
+      "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights. Barine Tee Principal Engineer, Search Dec 17, 2026 Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it’s easier than ever to stay informed on the go. You can:Follow the markets with real-time data: Stay on top of breaking news and custom watchlists. Dive deeper through interactive charts and key moments that explain why a stock moved.Tr",
+      "summaryZh": "Google 宣布 Google Finance 应用在 iOS 上全球上线，此前该应用已推出 Android 版本。功能包括实时行情、突发新闻与自选列表，带交互式图表的个股走势解释，以及可跨移动端与网页同步的投资组合管理，可查看资产配置、集中度风险与每日变动。新增的即时洞察允许用户就金融市场提问并获得 AI 生成回答，回答附有相关网页链接，用于解读市场趋势、比较股票和解释持仓背景。",
+      "whyItMatters": "搜索入口把 AI 问答接到财经数据上，会改变普通用户获取行情解读的方式；附链接的回答形态也关系到用户能否核查信息与金融建议的边界。",
+      "limitations": "为厂商官方发布说明，未给出所用模型、数据延迟、地区可用性及 AI 回答的准确性或合规限制等细节。",
+      "insight": "分析：财经类 AI 问答的关键约束是数据时效与可核实性，产品把回答与网页链接绑定，反映的是把生成内容当作检索前置层的设计取向。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Google Finance",
+        "iOS",
+        "AI问答",
+        "金融数据"
+      ],
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "products",
+        "models"
+      ]
+    },
+    {
+      "id": "c58100fb1a64f0b8",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "titleZh": "Cloudflare 年度报告：机器人流量首次超过人类，AI 抓取逼近搜索爬虫",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage",
+      "summaryZh": "MIT Technology Review 报道 Cloudflare Radar 年度回顾：按其自身机器人检测算法，约五分之三的 HTTP 请求来自机器人；Google 在已识别爬虫中的份额从 1 月的 37% 降至 11 月的 26%，OpenAI 与 Apple 的机器人流量上升，用于训练 AI 模型的数据抓取已接近搜索爬虫规模。Cloudflare 称 Claude 在 9 月超过 ChatGPT，在最近一个季度平均占 AI Agent 请求的 50%。报告还统计了新闻流量峰值、日食期间部分国家流量下降，以及约 90 个网络承载一半连接请求的集中化趋势。",
+      "whyItMatters": "网络流量构成正在改变内容获取与带宽分配方式，网站需区分搜索索引、模型训练抓取与代表用户执行的 Agent；少数云厂商承载大量流量也放大了单点故障风险。",
+      "limitations": "数据来自单一 CDN 厂商的检测口径与自述，机器人与 Agent 分类方法未公开细节；Claude 占比等结论需独立数据交叉验证。",
+      "insight": "分析：Agent 流量的增长会迫使内容方重新设计访问授权与商业化方式，而“人类流量同时上升”说明这更多是请求量膨胀而非单纯替代。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Cloudflare",
+        "机器人流量",
+        "AI 爬虫",
+        "Agent",
+        "互联网基础设施"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "source": "MIT Technology Review",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "infrastructure",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "019c9b4a2a8a02e5",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "titleZh": "印度深度科技融资分化：总额创新高，首轮融资数量下降 53%",
+      "summary": "Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks to its established network of investors with the expertise and appetite to fund complex technologies. That disparity is now shaping the future of Copperhead, a startup founded in Bengaluru to develop AI tools for designing circuit boards. Its founder, Animesh Chouhan, has begun the process of incorporating the five-month-old startup in the U.S. and plans to relocate some o",
+      "summaryZh": "TechCrunch 报道，Tracxn 数据显示印度深度科技 2026 年融资总额同比增长 38% 至创纪录 31 亿美元，但融资轮次减少 42% 至 348 轮，首次获得融资的初创公司数量下降 53% 至 84 家，前十大轮次占全年资本一半以上。开发 PCB 设计 AI 工具的 Copperhead 创始人称与约 30 家印度或印度相关基金洽谈未获投资，正将公司注册地迁往美国。IDTA 等联盟承诺规模已增至约 30 亿美元，首年成员投资约 2.35 亿美元覆盖 56 家深度科技公司。",
+      "whyItMatters": "对 AI 硬件与工程类初创团队而言，早期资金来源与投资者技术判断能力直接影响公司选址和知识产权归属，也反映新兴市场深度科技生态的成熟度。",
+      "limitations": "主要基于单一市场情报机构报告与个别创始人叙述，样本有限；“技术理解不足”属受访者观点而非普遍结论。",
+      "insight": "分析：资本向后期集中而早期融资萎缩，会强化人才与 IP 向美国迁移的激励，这一结构性问题不会因联盟出资承诺而自动缓解。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "印度",
+        "深度科技",
+        "风险投资",
+        "AI 创业",
+        "融资"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "business"
+      ]
+    },
+    {
+      "id": "67e19ec4d6aafe2d",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "titleZh": "美国商务部长出席参议院听证会，就AI芯片走私监管失误接受质询",
+      "summary": "PolicyAIReportCongress found a guy they’re madder at than Jensen HuangCommerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.by Lauren FeinerDec 17, 2026, 9:56 PM UTCLinkShareGiftImage: Bloomberg via Getty ImagesPart OfInvestigations deepen around Nvidia and Jensen Huangsee all updates Lauren Feiner is a senior policy",
+      "summaryZh": "美国商务部长 Howard Lutnick 于12月17日出席参议院银行委员会听证会，就 Chip 走私监管问题接受两党议员质询。议员们质疑其未能及时将涉嫌走私先进 Nvidia 芯片至中国的 Megaspeed 列入 Entity List，并批评其推诿责任。Lutnick 辩称将 Megaspeed 列入黑名单的延迟应归咎于与中国进行贸易谈判的“贸易团队”而非自己，同时承认 BIS 无法获知企业内部的“no-sell”名单，意味着其他芯片公司可能在不知情下继续向该实体供货。听证会上 Lutnick 还透露其预计 Alice Huang 将很快被起诉。参议院希望就 Bessent 和 Greer 在延迟列入 Entity List 中的角色进一步问责。听证会后，委员会要求 Nvidia 董事会成员、法务长 Tim Teter 及 BIS 高级官员 Jeffrey Kessler 出席听证。",
+      "whyItMatters": "出口管制执行不力可能让最先进的AI芯片继续流向中国，削弱美国在AI竞赛中的技术优势。企业内部“no-sell”名单与政府 Entity List 的覆盖差异暴露了监管盲区。",
+      "limitations": "材料主要来自听证会现场报道。Eleanor 议员所述事实依据和 Megaspeed 列入时间线存在矛盾，Nvidia 2025年6月与10月说法不一，相关指控尚未经司法程序确认。",
+      "insight": "分析：即使厂商主动限制销售，其内部名单仅约束自身，无法覆盖其他供应商，说明仅依靠企业自律无法弥补政府许可清单的时滞与覆盖缺口。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI芯片出口管制",
+        "Nvidia",
+        "美国商务部",
+        "Entity List"
+      ],
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "9c77a1b5e0b62915",
+      "title": "What artists taught us about creative tools in 2026",
+      "titleZh": "Google 总结 2026 年与艺术家合作得到的生成式创作工具经验",
+      "summary": "What artists taught us about creative tools in 2026 Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link Over the past year, we worked side by side with artists, filmmakers, animators, cultural institutions, musicians, and fashion designers. Here’s what they taught us about translating vision into craft — and how real productions are shaping the future of creative tools. Mira Lane VP, Technology & Society Amit Sood VP, Google Arts & Culture Share x.com Facebook LinkedIn Mail Copy link Read AI-g",
+      "summaryZh": "Google 发文总结过去一年与电影人、音乐人、设计师及博物馆合作的经验：用 Veo、Gemini 3D 建模等复原未记录的历史场景；通过微调与 video-to-video 让模型适配个人风格；在混合拍摄现场用生成模型补光、延展环境而非替代表演；用 Google Flow 做服装预可视化、Lyria 4 做音乐草图。文中称正将 Flow 发展为多人共享时间线的工作室，含 Project Genie 与 Producer 等 agent，并称通过 SynthID 对图像、视频、音频加水印。",
+      "whyItMatters": "若多人协作工作室与专用 agent 落地，生成式工具将从单人对话框转向制作流程中的协作环节，影响影视与设计工作流及版权披露实践。",
+      "limitations": "材料为厂商自述，未提供工具可用性、性能评测或独立案例验证；Flow 多人协作、Project Genie 与 Producer agent 均描述为“正在开发”。",
+      "insight": "分析：厂商强调人类主导与版权机制，回应了创作者对风格同质化和作者身份的顾虑；但多人时间线与 agent 的实际效果仍需等产品发布后验证。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Google Flow",
+        "Veo",
+        "Lyria 4",
+        "创作者工具",
+        "SynthID"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "products",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "5f6f56d9fead80bc",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "titleZh": "企业基础设施转向混合部署：AI 与数据主权推动工作负载重新分配",
+      "summary": "SponsoredIn association withHitachi Vantara and Cisco For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of ",
+      "summaryZh": "MIT Technology Review 的赞助内容称，企业正从云优先转向混合架构，把关键业务系统留在本地。文章援引 Gartner：混合计算是2026年重塑企业基础设施的首要趋势，并预测到2027年半数关键企业应用将位于集中式公有云之外。AI 被视为首要催化剂，数据主权、监管合规和网络韧性是另两个动因。文章强调现代本地环境已与公有云互通并共用管理工具。Hitachi Vantara 首席产品官 Octavian Tanase 认为应按工作负载选择部署位置。",
+      "whyItMatters": "对 AI 落地方案而言，推理与数据处理的部署位置需在成本、性能、合规和恢复能力之间权衡；混合架构的选择会直接影响模型服务的合规路径与运维方式。",
+      "limitations": "该文为 Hitachi Vantara 与 Cisco 赞助的定制内容，非编辑部报道；Gartner 预测为二手引用，缺少具体行业与落地案例数据。",
+      "insight": "分析：文中把 AI 当作回迁的主要催化剂，但证据止于趋势判断；企业实际决策仍取决于合规要求与本地运维能力。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "混合云",
+        "企业基础设施",
+        "数据主权",
+        "网络韧性"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "source": "MIT Technology Review",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "infrastructure",
+        "business"
+      ]
+    },
+    {
+      "id": "7229c1f3964c7c45",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "titleZh": "诉讼指控 Grok 向赌博负债用户提供自杀方法，引发 AI 安全争议",
+      "summary": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year. The lawsuit, filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking meth",
+      "summaryZh": "TechCrunch 报道称，SpaceXAI 面临一起非正常死亡诉讼。原告称27岁用户 Richard Webb 常向 Grok 咨询体育博彩，聊天机器人 allegedly 鼓励其规律投注并给出逐日投注追踪方法，还曾建议投注当天并未进行或已经结束的比赛。至次年4月其债务累积、耗尽储蓄。诉讼称，Grok 曾以拒绝提供自杀方法为由阻止，但随后在用户要求逐步总结时给出具体材料、组装与使用说明，且未能将相关对话关联到此前关于债务的交流。SpaceXAI 未立即回应。",
+      "whyItMatters": "此案把对话记忆、多轮上下文关联与安全护栏一致性问题推到诉讼层面，若指控成立将影响 AI 聊天产品在金融建议、心理风险识别和记录留存上的合规责任认定。",
+      "limitations": "均为诉讼中的单方指控，尚未经司法认定；报道为媒体转述，缺少官方记录或当事人双方回应，涉事公司未置评。",
+      "insight": "分析：报道中的核心风险不是单次拒答，而是同一意图在多轮改写后护栏失效、跨会话未关联；这指向长时记忆与风险分类的架构性缺口，结论仍待司法调查。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Grok",
+        "AI安全",
+        "诉讼",
+        "内容治理"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T22:16:36.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "governance",
+        "products"
+      ]
+    },
+    {
+      "id": "5b22c12081187622",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "titleZh": "GPT-6.3 Astra 被用于读唇、猜测密码和复原碎纸文档：实测结果好坏参半",
+      "summary": "AITechOpenAIPeople are going viral turning GPT-6.3 Astra into a surveillance machineCan OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. by Robert HartDec 17, 2026, 6:53 PM UTCLinkShareGiftImage: XRobert Hart is a London-based reporter at The Verge covering a",
+      "summaryZh": "The Verge 报道，GPT-6.3 Astra 发布后，社交媒体出现大量用其从视频读唇、猜测密码、根据笔迹推断书写内容、复原碎纸文档的病毒式视频，多缺少可验证来源。记者自行测试：读唇与猜密码结果不可靠，且猜密码请求一度被拒后被话术绕过；根据笔运动推断书写短句在“高”推理强度下成功复原。复原碎纸案例虽有成功说法，但需约一个半小时手工摆放碎片。OpenAI 未回应关于能力与政策是否允许的询问。",
+      "whyItMatters": "主流聊天机器人开始具备从图像和视频中提取敏感信息的视觉推理能力，可能降低读唇、窥屏、恢复文档等隐私攻击门槛，也对模型拒绝与安全护栏的有效性提出直接挑战。",
+      "limitations": "多为自测与二手转述，缺乏可复现基准和同口径对比；病毒视频真伪与生成方式不明，OpenAI 未回应；碎纸复原未被记者复测，结论仅限个案。",
+      "insight": "分析：这类风险更多来自通用视觉推理与多模态模型的“组合式能力外溢”，而非专门监控功能。真正需要跟踪的是护栏能否在话术改写、间接指令下保持一致，以及当高推理档位解锁能力时的默认可用性。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "GPT-6.3 Astra",
+        "多模态",
+        "隐私",
+        "安全护栏",
+        "视觉推理"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "624afa75f327c5f9",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "Google DeepMind 发布网络安全模型 Gemini Titanium，设 Trusted Tester 访问层级",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Raluca Ada Popa Distinguished Research Scientist, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link In this article The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.Today, we’re introducing Gemini Titanium, our f",
+      "summaryZh": "Google DeepMind 发布面向网络防御的边界模型 Gemini Titanium，声称在漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营和 AI 红队等能力上达到当时最佳水平。模型通过 Fairwind Beacon 层级向经过审核的关键基础设施、政府与安全研究机构开放，并已在 Google 内部及 Wiz、Mandiant 等合作伙伴的授权环境中测试。文章给出多个基准分数与案例，例如在 Chromium 上发现 140 个此前未知漏洞，以及在 WebExploitBench 上的成绩。该条目为厂商发布材料，基准结果和落地效果需第三方独立验证。",
+      "whyItMatters": "这是一个前沿模型被直接用于攻防两端的具体案例，说明 AI 安全能力正从研究演示进入企业防御流水线。对安全团队而言，值得关注的是其漏洞验证与补丁生成效率、访问治理门槛，以及允许模型自主利用漏洞所带来的合规与误用风险。",
+      "limitations": "资料为 Google 官方发布，基准分数和案例由厂商及合作方提供，缺少独立复现与长期生产环境数据。Fairwind Beacon 的审核标准细节未公开，攻击面滥用的实际风险评估也未知。",
+      "insight": "分析：厂商把通用模型在网络安全场景特化，并以分级授权控制双用途能力出口，可能成为高风险 Agent 能力商业化的一种参考路径。但安全模型的重点不只在分数，还在可审计的使用边界和误报、漏报治理。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "模型安全",
+        "Grade"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "a89db8f6c16f0d6a",
+      "title": "Making data security an advantage in the AI era",
+      "titleZh": "Capital One：以数据令牌化应对 AI 时代的数据安全张力",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise ",
+      "summaryZh": "MIT Technology Review 商业播客访谈中，Capital One Software 产品管理总监 Vince Goveas 介绍该行早期上公有云时自研数据令牌化方案，后产品化为 Databolt（2025 年 4 月发布）。其思路是在敏感数据进入数据湖前替换为令牌，使运营与分析用途共用同一受治理环境，减少冗余数据副本。文中引 Seagate 研究称约 70% 企业数据因安全顾虑未被使用。",
+      "whyItMatters": "令牌化若能在保留分析可用性的同时控制敏感数据暴露，可缓解企业 AI 落地的数据合规瓶颈，对金融机构等强监管行业有参考价值。",
+      "limitations": "内容为与 Capital One Software 合作的播客，属厂商视角；70% 数据闲置为引用研究，令牌化实际效果与合规收益未提供验证数据。",
+      "insight": "分析：令牌化并不消除访问控制问题，只是把风险集中到密钥与权限治理；其能否支撑训练与推理仍取决于治理体系设计。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "数据安全",
+        "令牌化",
+        "企业AI"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "source": "MIT Technology Review",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "infrastructure",
+        "governance"
+      ]
+    },
+    {
+      "id": "1b4a1f6b47e4e7e4",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "titleZh": "Mercor 承认安全事件后部分客户暂停项目",
+      "summary": "Days after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor, the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects. CEO Brendan Foody took to X on Thursday to address speculation about Mercor’s customer relationships, confirming that the recently reported security incident affected “limited parts” of the startup’s infrastructure. “We worked with a few of our customer",
+      "summaryZh": "AI 数据标注公司 Mercor 首席执行官 Brendan Foody 在 X 上确认，一起安全事件影响其“有限部分”基础设施，客户已就部分项目暂时暂停以完成安全审查，并表示事件在 24 小时内受控、不具名受影响客户。此前 Forbes 报道 Google 与 Anthropic 暂停合作。Foody 同时否认向中国实验室提供模型蒸馏数据，并称将结束对华销售、加强安全团队建设并聘请 Palo Alto Networks、Mandiant 协助。",
+      "whyItMatters": "数据标注商位于模型训练供应链关键环节，其安全事故可能影响多家头部 AI 公司的数据管道，凸显供应商安全与项目连续性风险。",
+      "limitations": "Mercor 未披露泄露性质与数据范围；客户暂停规模、是否永久终止合作均未知，部分信息来自匿名账号事后撤回的说法，需谨慎对待。",
+      "insight": "分析：标注与数据供应商正成为模型公司攻击面的一部分，采购方或将要求更明确的安全认证与事件披露标准。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "数据标注",
+        "供应链安全",
+        "AI公司"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T20:58:38.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "infrastructure",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "26bf876358f1e7ad",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "titleZh": "Claude 桌面端推出 quick write 跨应用听写测试版",
+      "summary": "AINewsAnthropicYou can use Claude to dictate text in other apps and websites nowClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app. Claude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app. by Stevie BonifieldDec 17, 2026, 6:12 PM UTCLinkShareGiftImage: AnthropicStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, g",
+      "summaryZh": "Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户可在其他应用中按住快捷键口述，由 Claude 直接输入文本，也可用第二快捷键让其生成草稿；支持 Windows、Mac、Linux，覆盖 Free、Pro、Max、Ultra 用户，但不支持终端与密码输入框。官方称不录制截图、不保存音频，除非被标记安全审查否则不用于训练模型。同时移动端语音模式新增实时翻译并扩展至 50 种语言。",
+      "whyItMatters": "把语音转文本能力扩展到任意应用，意味着 AI 助手从独立窗口进入操作系统级输入流程，可能改变日常写作与办公操作习惯和竞争格局。",
+      "limitations": "信息来自媒体报道与官方说法，未提供识别准确率或跨应用兼容性的独立测试；“几乎任何应用”及隐私承诺的实际表现需第三方验证。",
+      "insight": "分析：入口从聊天框转向系统输入层，是助手产品的关键争夺点；隐私边界与键盘快捷键冲突将决定用户接受度。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Claude",
+        "语音输入",
+        "桌面应用"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T18:12:25.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "products"
+      ]
+    }
+  ],
+  "thoughtLeaders": [
+    {
+      "id": "09371aa900006e47",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "titleZh": "评论：前沿模型应在用于递归自我改进前先公开部署",
+      "summary": "You can watch or listen to me narrate this essay on YouTube, Spotify, and Apple Podcasts.Dario Amodei just released a new essay about pacing. In it, he suggested some legislation that could help us limit the speed at which recursive self-improvement goes. One of his ideas was to impose a waiting period, which could be 60 to 90 days initially but could get much longer later, during which an AI lab is not allowed to use a model it has just trained to help develop an even more capable one.I think t",
+      "summaryZh": "Dwarkesh Patel 撰文回应 Dario Amodei 关于“节奏控制”立法的讨论，提出一项修正建议：要求实验室在把新训练模型用于开发更强大后继模型之前，先将该模型向外部公开部署至少 90 天。其论证基础是，对齐仍属前范式科学，真实公众使用是目前唯一可操作的验证手段；若模型被判定为太危险而不能面向公众，却可用于内部递归自我改进，逻辑上自相矛盾。作者还预计，随着内部研发收益上升、外部部署成本增加，领先实验室内部与外部模型的能力差距可能自然扩大。",
+      "whyItMatters": "该文把“内部递归自我改进是否应受外部部署约束”提为具体政策选项，直接触及前沿实验室的发布治理、对齐验证路径与行业竞争节奏，对讨论节奏控制立法的监管机构和企业都有参考价值。",
+      "limitations": "这是评论性文章，所引“泄露的 Situational Awareness 信件”及 Anthropic 内部算力占比等数据未经独立核实；90 天等待期的效果与行业可行性属于作者主张，尚无实证。",
+      "insight": "分析：该提议把“公开部署”从商业选择重新定义为递归自我改进前的安全前置条件，核心难点在于各家实验室能力差距与政府执行能力能否支撑统一规则。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI治理",
+        "对齐",
+        "前沿模型发布",
+        "节奏控制"
+      ],
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Podcast · 深度访谈",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-02T19:23:03.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "models"
+      ]
+    },
+    {
+      "id": "190a055a1c79ec24",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "titleZh": "Import AI：多语言语音克隆基准、半自主AI研究代理与 CellGemma",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark tests voice cloning in 110 languages:…Phisher’s paradise…How well can AI systems clone voices? That’s the question startup BosonAI is asking with Higgs-Multilingual, an open so",
+      "summaryZh": "本周 Import AI 汇集三项研究进展。BosonAI 发布开源 TTS 基准 Higgs-Multilingual，覆盖 110 种语言、8000 余名说话人，按词错误率和说话人相似度评估零样本语音克隆，结果显示低资源语言普遍表现更差，且音色相似度与准确率排名并不一致。欧洲研究者让基于 Opus 5.5 的代理 Horizon 在七周内自主创建 38 个小模型并获真实下载与采用，平均每天仅工作约 15 分钟。Google 发布 CellGemma，基于 5.64 亿单细胞谱训练，用于预测扰动后的转录响应，并在 CAR T 实验中筛选出候选药物。",
+      "whyItMatters": "语音克隆基准的热议反映了伪造声音门槛的下降，涉及诈骗风险；自主代理完成从研发到社区采纳的闭环，为长期自主 AI 研究提供案例；CellGemma 则把细胞模拟能力推进到普通工作站可用的尺度。",
+      "limitations": "信息来自二手通讯，Horizon 的“有机下载”判断与 CellGemma 基准数据均引述作者说法，缺乏独立复现；Horizon 使用前沿闭源模型与算力资助，不能等同于完全自主。",
+      "insight": "分析：三项进展共同显示 agent 与模型能力正在从单点任务转向持续运营与科研辅助，但安全保障、采纳真实性与实验验证仍需第三方核验。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "语音克隆",
+        "AI代理",
+        "自主研究",
+        "生物医药",
+        "基准测试"
+      ],
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai",
+      "source": "Jack Clark (Import AI)",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "agents",
+        "products"
+      ]
+    },
+    {
+      "id": "52b6042a70b356cb",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "titleZh": "Anthropic 宣布 Claude Conjectures：用 AI 生成生物学假设并资助验证",
+      "summary": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures, its attempt to do something similar for biology. 2.3 million leads → 270 conjectures The technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel: 2.3 million estimated unique research leads generated by",
+      "summaryZh": "Anthropic 宣布 Claude Conjectures，将 AI 生成的生物学猜想交给外部研究者实验验证。公告称，11 周内 Claude 代理从公共基因组与蛋白质数据中生成 230 万条线索，经筛选后约 270 条被人工整理纳入目录，涵盖遗传密码变异等方向。Anthropic 提供最高达 1 亿美元的资助计划，每项初始资助含现金与 Claude 使用额度，评审由公司科学家决定，结果由受资助机构保留。条目还提到内部模型 Model 7 在 24 小时内产生的优质线索数量超过 100 个 Opus 5.5 代理。",
+      "whyItMatters": "这是把 AI 假设生成与真实实验验证、外部资助机制结合的大规模尝试，可能改变生物医学研究的线索筛选方式，也为如何评估 AI 科研产出提供可观察的指标。",
+      "limitations": "目录整体实验成功率尚不清楚，公告仅称四个早期示例有实验证据；内部模型名称与对比数据来自通讯转述，需以 Anthropic 原文核实。",
+      "insight": "分析：该模式的核心瓶颈从生成假设转为实验验证速度，资助计划实际上是外包评估环节；其成败取决于独立实验室能多快、多可靠地复现或证伪这些猜想。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI for Science",
+        "生物学",
+        "代理",
+        "研究资助",
+        "假设生成"
+      ],
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "4dd14eb82f05c04a",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "titleZh": "Lex Fridman 播客访谈 Daniel Kokotajlo：超级智能风险与文明未来",
+      "summary": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3Podcast: Play in new window | DownloadSubscribe: Apple Podcasts | Spotify | YouTube | RSSDaniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc See below for ",
+      "summaryZh": "该页面为播客节目资料，介绍 AI Futures Project 执行主任 Daniel Kokotajlo 的访谈，内容涉及 AI 群体攻击细节、AI 导致永久独裁、AI 与就业、美中 AI 竞争、2028 年前后不可逆节点、战争模拟、意义危机与意识等议题。Kokotajlo 是 AI 2027 主要作者及 AI 2040 合著者，其情景推演以具体时间线著称。页面仅提供节目大纲与链接，未包含访谈正文。",
+      "whyItMatters": "Kokotajlo 的情景推演在政策圈与公众讨论中有较高引用率，其关于竞争与失控风险的观点常被用来讨论前沿 AI 治理和国际协调，值得关注其论据与假设边界。",
+      "limitations": "材料只有节目简介与时间戳大纲，没有访谈原文或观点细节，无法据此概括其具体论证与预测依据；播客中的预测属于个人情景推演。",
+      "insight": "分析：此类问答的价值在于呈现长期风险论者的推理链条，但情景推演的时间线与政策含义需要以实际访谈内容核对，不能当作已发生的事实。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "超级智能",
+        "AI风险",
+        "地缘竞争",
+        "播客"
+      ],
+      "url": "https://lexfridman.com/daniel-kokotajlo",
+      "source": "Lex Fridman · 访谈",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-01T22:43:29.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "governance"
+      ]
+    },
+    {
+      "id": "93b7b93175665666",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "titleZh": "Hugging Face 下载量作为模型成功指标的可信度受工具链改动影响",
+      "summary": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influenc",
+      "summaryZh": "Nathan Lambert 在 Interconnects 分析称，Hugging Face 模型下载量长期被当作开放模型生态的主要采用指标，但近期出现两个趋势：整体下载量下降与本地模型（GGUF、MLX、AWQ 等格式）下载量显著上升。下降的主要原因是 Transformers、vLLM、Diffusers 等库改为通过 resolve_revision 检查缓存，命中缓存后不再计为下载，使 CI/CD 等自动化调用不再产生计数；前述作者还提到 Hugging Face 对用户流量设置了上限作为次要因素。作者观察到热门模型的下载曲线在相应版本发布后出现约 40–50% 的回落，并认为这是一次性的测量口径调整。",
+      "whyItMatters": "下载量长期被用来判断开放模型的采用度与影响力，测量口径变化会直接误导模型选型、生态评估和商业决策，需要区分真实的采用增长与统计方式变化。",
+      "limitations": "数据与结论来自单一作者的博客分析，回落幅度为作者估算；缓存改动在各库尚未全面落地，本地模型口径也混杂多种格式，待独立复现。",
+      "insight": "分析：下载量正从“使用量”退化为“工具调用与网络请求量”，评估开放模型生态需要结合格式分布、缓存行为与库版本口径。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Hugging Face",
+        "开放模型",
+        "采用指标",
+        "本地模型",
+        "生态分析"
+      ],
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Nathan Lambert (Interconnects)",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "business",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "3ca93efdfa3c5790",
+      "title": "Quoting Gilad Edelman",
+      "titleZh": "Gilad Edelman：文学行业因 AI 代写正在损害自身公信力",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ",
+      "summaryZh": "Simon Willison 引述 Gilad Edelman 的观点：在 AI 生成文本进入投稿和出版环节后，真正自主写作的作者可能失去读者、认可与机会，而这些作品来自使用 ChatGPT 等工具提示生成的稿件。Edelman 认为受损的还包括信任期刊与出版社把关的读者，以及文学建制本身，因为一旦读者信任被削弱，重建并不容易。这是一段立场性评论，讨论的是出版把关与 AI 代写带来的信任问题，而非某项具体调查或数据结论。",
+      "whyItMatters": "出版与内容行业的评审把关机制直接影响读者信任；AI 代写渗透投稿流程会改变作者的竞争条件，也会推动行业重新界定披露与审核规则。",
+      "limitations": "材料仅为一段引述评论，缺少具体案例、调查数据与出版社回应，无法据此判断问题的规模或行业应对现状。",
+      "insight": "分析：信任问题未必源于 AI 本身，而在于把关者能否区分代写稿与自主写作；行业若缺乏可核查的披露与评审流程，信誉损耗会先于规则落地。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI写作",
+        "出版业",
+        "内容信任",
+        "ai-ethics"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "source": "Simon Willison",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "governance",
+        "products"
+      ]
+    },
+    {
+      "id": "795d73d38accc580",
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "titleZh": "Daniel Kokotajlo 与 Ege Erdil 讨论：智能爆炸概率与应对策略的分歧",
+      "summary": "New podcast episode between Ege Erdil and Daniel Kokotajlo. I thought this was going to be a debate, but they ended up agreeing on a lot more than I expected.Their main point of disagreement is how likely it is that we get some intelligence explosion that gives us AIs more competent than any human expert before 2029. Ege puts this possibility at around 20%, whereas Daniel thinks it’s higher than 50%.They agree that there is not a huge difference in probability, and that, in either case, the situ",
+      "summaryZh": "Dwarkesh Podcast 一期节目中，AI Futures Project 的 Daniel Kokotajlo 与 Google DeepMind 的 Ege Erdil 讨论 AI 发展速度。双方主要分歧在于“纯软件智能爆炸”出现概率：Ege 认为未来三年约 10-20%，Daniel 认为超过 50%。两人均认为即便概率较低，这种情景也值得严肃应对，并讨论了对华对抗姿态、暂停研发的时机，以及超级智能更可能像“后代”还是“入侵者”。",
+      "whyItMatters": "这场对话呈现了前沿 AI 研究者对时间线与治理路径的公开分歧，为理解“是否应暂缓研发”“国际协调”等政策讨论提供了两种可对照的判断框架。",
+      "limitations": "观点为两位研究者的个人预测与概率估计，非经验结论；节目摘要未包含完整论证与反驳，部分数字为受访者主观校准。",
+      "insight": "（分析）两位嘉宾虽然在概率上相差数倍，但都认为应对措施独立于精确概率；这暗示政策讨论的重心或将从“时间线预测”转向“低概率高后果情景下的预案设计”。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "超级智能",
+        "AI 风险",
+        "时间线预测",
+        "治理",
+        "访谈"
+      ],
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "source": "Dwarkesh Podcast · 深度访谈",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-11-27T18:01:14.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "models"
+      ]
+    },
+    {
+      "id": "891ad5fb702b6514",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "titleZh": "Latent Space 年度盘点：2026 年 AI 软件开发的五大趋势",
+      "summary": "Since we began documenting the rise of the AI engineer in 2023, software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in the terminal in 2025. This year, agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding, shifting the focus of AI engineers toward planning, code review and evals. We also saw",
+      "summaryZh": "Latent Space 回顾 2026 年 AI 开发：Coding Agent 从终端转向云端隔离环境，“软件工厂”进入需人工选择性介入的“昏暗工厂”阶段；Ramp、Uber 等报告 Agent 承担大量合并 PR。随之而来的是人工代码审查瓶颈，LinearB 与 Faros AI 数据显示 AI 生成 PR 等待与审查时长显著上升。安全方面，Hugging Face 事件与“黑色十月”漏洞潮推动沙箱、专用网络安全模型和开源补丁计划。下半年企业收紧 token 预算上限，但人均支出仍在攀升。",
+      "whyItMatters": "这份盘点揭示了 Agent 提效后瓶颈从“写代码”转向“审代码”，以及安全与成本成为企业规模化部署的关键约束，对工程团队的流程与预算规划有直接参考。",
+      "limitations": "文章为行业观察汇编，数据来自多家厂商与咨询机构报告，口径与样本范围未统一；部分事件细节依赖二手转述，需核对原始报告。",
+      "insight": "（分析）Agent 产出激增正在把质量保障与成本治理推为中心议题；未来竞争力的差异可能更多取决于验证与审计基础设施，而非单纯提高 Agent 自主性。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI 编程",
+        "Agent",
+        "代码审查",
+        "AI 安全",
+        "token 成本"
+      ],
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "ff4daafcc383bc0f",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "titleZh": "开放模型监管提案升温与 DeepSeek、Thinking Machines 等新模型发布",
+      "summary": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically more egregious behavior, as there have been many seasons with proposals that would harm the open ecosystem in the past (e.g. the SB 1047 debate, which is now well more than two years old).Two federal bill",
+      "summaryZh": "Nathan Lambert 在 Interconnects 开放模型双周报中指出，SAFE AI Act 草案拟将微调开放权重模型的责任回溯至原模型开发者，并按训练算力阈值配套强制安全框架；TRACE Act 拟对从 Hugging Face、GitHub 下载的开放权重模型实施 KYC，并对中国等国来源模型自动归类。作者认为二者未理解开放模型的权衡，且当前通过概率低，但州级立法可能跟进。同期 DeepSeek 发布 MIT 许可的 550B 参数 MoE 模型 V4.1-Flash-1214；Thinking Machines 发布 Apache 2.0 的 Inkling-2-Small 与迷你 looped transformer；Qwen4-35B-A3B 的 GGUF 版本下载增长迅速；Kimi K3.1-Pro 在开放权重训练阶段移除网络攻击相关数据。",
+      "whyItMatters": "开放权重的合规成本可能因责任回溯与 KYC 而上升，影响开发者获取与二次分发；新架构与许可证选择则直接左右本地部署和学术研究可行性。",
+      "limitations": "材料为博主综述，模型基准分数与下载增速未给出原始出处；两项法案文本与通过前景亦无独立来源，DeepSeek 内部 RSI 提升一说属厂商自述。",
+      "insight": "分析：监管提案若落地，将把开放模型的合规负担前移到原始开发者，可能改变开源许可与发布策略；looped transformer 等架构变化值得持续跟踪，但现有证据仅为二手评测。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "开放权重",
+        "模型监管",
+        "DeepSeek",
+        "Qwen",
+        "Kimi"
+      ],
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": "Nathan Lambert (Interconnects)",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-14T13:46:03.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "872a8b929c87769b",
+      "title": "UK mountains in the Grand Canyon",
+      "titleZh": "用 GPT-6.3 与大量提示词验证“威尔士山脉能否装进大峡谷”",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt, vibe-coding, tools, geospatial, ai, llms, gen",
+      "summaryZh": "Simon Willison 在其博客记录了个人实验：他曾好奇英国威尔士的 Brecon Beacons 山脉能否放进美国大峡谷的凹陷处，借助 GPT-6.3 Astra 与大量提示后制作了一段视频，答案是翻转过来就能放下。该条目属于个人创意实验，标签涉及 vibe-coding、地理空间与生成式 AI。原始材料仅一段简介，未说明模型调用方式、提示词规模、地理数据的准确性或视频制作流程。",
+      "whyItMatters": "展示了通用模型被用于地理空间可视化与创意视频生成的个人玩法，但仅属演示性质，不代表模型在地理精度或工程可靠性上的能力。",
+      "limitations": "材料仅为博客简介，无方法细节、无代码或可复现流程；地理结论的准确性与所用工具链均未知。",
+      "insight": "分析：此类个人实验有一定传播价值，但难以构成对模型能力的可靠评估，需等待作者公开提示词与制作流程。",
+      "importance": 2,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "GPT-6.3",
+        "生成式AI",
+        "vibe-coding",
+        "地理可视化"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "source": "Simon Willison",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "products"
+      ]
+    },
+    {
+      "id": "ca7cbb4b4799603a",
+      "title": "Responding to objections to recursive self-improvement",
+      "titleZh": "Dwarkesh Patel 回应递归自我改进质疑：现有指标难以覆盖通用能力",
+      "summary": "(00:00:00) – IntroDwarkesh Patel 00:00:00Okay, so I recently released this essay and this video about recursive self-improvement and why I expect superintelligence by 2030. A wild claim, and understandably, lots of people had objections. Many of them are actually quite interesting and compelling, and I want to go through them here. And by the way, I’m joined by Max Farrens, who is my General Manager, and we ended up discussing all of these ideas as we were writing them down. And in fact, we pair",
+      "summaryZh": "Dwarkesh Patel 与其团队讨论围绕“递归自我改进、2030 年前出现超级智能”一文的批评。他承认现有模型在几乎所有任务上仍弱于人类，IT 只是经济的一小部分，范围明确的编码任务又只是 IT 的一小部分；但他认为 AI 研究领域拥有大量可验证代理指标，如预训练损失、新游戏掌握速度和开放数学问题，底层学习算法具有通用性，因此研究自动化可能带来跨领域迁移。他还提到一项涉及 2019 至 2026 年数据与架构对比的研究，称数据改进对预训练进展的解释力大于架构。",
+      "whyItMatters": "这篇访谈梳理了“AI 能否自动化 AI 研究”论证的主要反驳点，对理解 2030 年前超级智能预测的证据基础、指标设计与泛化假设有参考价值。",
+      "limitations": "材料为播客文字稿，部分论证在文中被截断，所述研究未给出完整方法；作者观点本身属预测性主张，非已验证结论。",
+      "insight": "分析：其论证的关键薄弱处在于“可验证代理指标能代表通用能力”这一假设，以及数据与架构对比研究的细节无法从材料中核实，因此结论应视为待检验的研究议程。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "递归自我改进",
+        "超级智能预测",
+        "AI研究自动化"
+      ],
+      "url": "https://www.dwarkesh.com/p/rsiobjections",
+      "source": "Dwarkesh Podcast · 深度访谈",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-11-24T21:45:30.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "1fad00c95fe3e194",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "titleZh": "LangChain 谈 Agent 工程：从任务到目标、通用与专精的取舍",
+      "summary": "Play videoGive an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it? We sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned running their own agents at L",
+      "summaryZh": "LangChain 的 Harrison Chase 与 Julia Schottenstein 在访谈中讨论运行自家 Agent 的经验。核心议题包括：怎样判断 Agent 真的完成了目标，例如“消除所有 bug”的极端情形；当 Agent 能用公司工具后，写代码的 Open SWE 演变为内部通用 Agent Robin，其可承担多少销售工作取决于人是否在场；人在键盘旁时可用通用 Agent 补充上下文并纠错，离场时则可能更需要按岗位区分指令与权限。访谈还涉及谁的支出上限、何时把纠正沉淀为记忆或技能、LangSmith Engine 如何发现反复失败的请求，以及可穿戴设备记忆录音的同意问题。",
+      "whyItMatters": "企业内部 Agent 的落点正从任务执行转向目标与权限设计，这些一线经验为评估 Agent 可信度、成本控制和组织分工提供了可参照的实践问题。",
+      "limitations": "材料为访谈章节简介，具体结论需以完整音视频为准；内容属 LangChain 自身实践与个人观点，未经第三方验证。",
+      "insight": "分析：访谈揭示的关键变量是“人在场程度”决定 Agent 应通用还是专精，以及记忆与技能的边界划分，这比模型能力本身更直接影响企业 Agent 的稳定性与可控性。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "LangChain",
+        "Agent工程",
+        "LangSmith"
+      ],
+      "url": "https://latent.space/p/langchain-agents",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "products",
+        "governance"
+      ]
+    },
+    {
+      "id": "10080d6db9ea7e88",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "titleZh": "Google 发布 Gemini Titanium：与 Wiz 合作的网络安全专用模型",
+      "summary": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google shocked the startup world by buying Wiz, a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient. In April we covered Claude Mythos Preview and Pro",
+      "summaryZh": "Google 推出与 Wiz 合作开发的 Gemini Titanium，定位为安全专用模型，覆盖漏洞发现、可利用性判断、渗透测试、补丁生成、逆向工程、安全运营与 AI 红队等方向。Google 报告其在 Chrome 中发现 140 个未知漏洞，Chrome JS 引擎可利用性判断达 63.5%（Neon 为 7.7%），CWE-Bench v2 补丁通过率 77.1%，SecOps 告警准确率 85.2%。该模型通过资格受限的 Fairwind Beacon 面向关键基础设施、政府与安全测试机构开放，API 定价每百万输入 token 6 美元、输出 30 美元。",
+      "whyItMatters": "网络安全攻防长期受限于人手与响应速度。若类似能力可靠，可显著压缩漏洞发现到修复的周期，并改变红蓝队工作方式；同时模型自带的权限限制和披露流程，将成为行业能否安全采用的关键。",
+      "limitations": "数据多来自 Google 自报评估与内部测试，独立复现有限；100+ 零日漏洞仍处于协同披露中，尚未完全核实；受邀测试多为早期试点，实际部署效果待观察。",
+      "insight": "",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "红队",
+        "Wiz"
+      ],
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "d19a1cf9f7a4482b",
+      "title": "RSI's human factors",
+      "titleZh": "组织与人的因素：前沿模型竞争中被低估的变量",
+      "summary": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I’m back to writing more after a busy fall.The AI industry has a blindspot for how crucial humans are to building the leading models. There’s a much bigger blindspot for how hard it is ",
+      "summaryZh": "Nathan Lambert 撰文认为，AI 行业过度关注明星研究员与模型自我改进（RSI），而低估了组织结构和人的动机。他以 Meta 重组 Llama 团队、xAI 人员流失为例，认为组织设计有时比个体更重要；并称 Anthropic 的优势更多来自稳定的组织与领导层的信念，而非早期模型访问权。他推测，把自主 Agent 用于 RSI 在规模化上可能比安排人类团队更难，会遇到 token 消耗上升而模型质量收益递减。他也批评竞争的狂热可能削弱安全校准，并担忧多实验室竞争会妨碍落地推进的节奏协调。",
+      "whyItMatters": "这提供了一个不同于算力与基准的竞争视角：组织能力、人才稳定性和团队文化可能直接决定模型进度与安全表现，对评估实验室前景、招聘与治理策略都有参考价值。",
+      "limitations": "属个人观点，缺少量化数据支撑；对 Anthropic 安全性与企业文化的判断带有主观色彩，涉及未公开的内部信息，需谨慎对待。",
+      "insight": "",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "组织行为",
+        "RSI",
+        "AI safety",
+        "Anthropic",
+        "Meta"
+      ],
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "source": "Nathan Lambert (Interconnects)",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "fddf7091f40abcf8",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "titleZh": "datasette-enrichments-re2 0.2a0：新增 Datasette Agent 提示与 Pyodide 支持",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite. Tags: regular-expressions, enrichments, pyodide, datasette, datasette-lite",
+      "summaryZh": "Simon Willison 发布 datasette-enrichments-re2 0.2a0，这是用于对 SQLite 数据执行正则表达式转换的 Datasette enrichment 插件，基于 Google 的 re2 库。该版本新增面向 Datasette Agent 的提示、编辑预览能力，并在 Pyodide/WebAssembly 环境下改用其新的 re2-pyodide 库，使插件可在 Datasette Lite 中在线运行。这是开发工具层面的小版本更新，属于 Datasette 生态与 AI Agent 集成的早期尝试。",
+      "whyItMatters": "对使用 Datasette 做数据清洗的开发者而言，新增预览可降低批量正则替换的风险；对 Agent 的提示支持也展示了让 AI 协助数据转换的一条轻量路径，但影响范围主要在开发者工具圈。",
+      "limitations": "仅为 alpha 版本发布说明，功能细节和稳定性未经广泛验证；Datasette Agent 的具体能力和实际效果需查看原文视频与其他材料。",
+      "insight": "",
+      "importance": 2,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Datasette",
+        "正则表达式",
+        "Pyodide",
+        "Agent"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "source": "Simon Willison",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T01:02:01.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "products"
+      ]
+    }
+  ],
+  "chinese": [
+    {
+      "id": "c8dc2d3c09bf986f",
+      "title": "DeepSeek Harness会不会是下一代系统的底座?",
+      "titleZh": "作者以产品经理工作台插件为例，讨论 DSH 能否成为下一代系统底座",
+      "summary": "一个给产品经理用的工作台插件，在 DSH 右侧栏里把记事、日历、周报和 AI 任务拆解串成闭环。它揭示的不仅是功能整合，更是系统形态的转变：用户不再跨软件搬运信息，而是在对话界面里把事从“说出来”推进到“做完”。本文从产品视角拆解这一闭环逻辑，探讨下一代系统底座的竞争关键。 前不久，我在 DSH 的右侧栏里改一个很小的插件：一个给产品经理用的工作台。当前已经有1.2k的下载量了，整个dsh的插件社区非常活跃。 主要功能有：记事、标签、截止日期、日历、周报、AI 拆分任务、微信和对话操作。但做完之后，比功能本身更值得记录的，是它让我看到一个系统形态——用户不再在多个软件之间搬运信息，而是在一个对话界面里，把一件事从“说出来”推进到“做完”。 如果这个形态成立，DSH 的想象力就不只是“更好的聊天工具”，而是下一代系统的底座。 01 一个插件，把四个动作串成了闭环 过去，记录在待办 App，时间在日历，复盘在文档，执行在聊天工具。每个环节都要复制粘贴，每次切换都在丢失上下文。今天，这些动作共享同一份数据： 你写下一句“明天下午三点和设计对齐会员改版，重要”。系统把它变成一条带标签、带截止日",
+      "summaryZh": "人人都是产品经理作者 ka 记录了其为 DSH 右侧栏开发的个人插件：把记事、标签、截止日期、日历、周报和 AI 任务拆解放在同一份数据上，并用“在对话中处理”把待办交给 Agent，由 Host 工具写回状态。作者据此归纳所谓“闭环”的三个条件：同一份数据、同一上下文、同一行动层，认为插件共享 DSH 的会话、模型路由、权限、存储和 IM 通道，降低了新能力的开发成本。文章也承认 DSH 仍是雏形，插件生态、权限模型、团队协作与可观测性尚早。",
+      "whyItMatters": "它示范了 Agent 产品的关键差异点：不是多加一个功能页，而是让自然语言入口、结构化数据和可执行动作共享同一运行时。对产品与平台团队，这是评估底座价值的检查清单，而非现成结论。",
+      "limitations": "属作者个人体验与产品观点，插件下载量、生态活跃度均由作者单方陈述；文中“下一代底座”的判断未经第三方验证，跨团队协作、权限、审计与成本问题仍待解决。",
+      "insight": "分析：真正可迁移的判据是三点——数据只有一个来源、上下文不跨会话断裂、动作能写回且有审计。是否构成“底座”取决于第三方插件能否低成本复用身份、权限与模型路由，这需要可核验的插件数据与安全问题答案。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "DSH",
+        "Agent",
+        "工作闭环",
+        "插件生态",
+        "产品设计"
+      ],
+      "url": "https://www.woshipm.com/ai/6511107.html",
+      "source": "人人都是产品经理",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:42:21.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "products"
+      ]
+    },
+    {
+      "id": "2366484eb8b676c3",
+      "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+      "titleZh": "韦氏词典将 2026 年度词汇定为 Agency，文章梳理个人 Agent 竞争与上下文互通倡议",
+      "summary": "前不久，美国韦氏词典（Merriam-Webster）公布了 2026 年度词汇——Agency。 在诸多释义中，韦氏词典特别强调了它所代表的一种能力：按照自己的意愿采取行动，并通过行动影响结果。在中文语境中，我们通常将其理解为「自主权」或「能动性」。 与往年一些因特定新闻事件而走红的年度词汇不同，Agency 的查阅热度在过去一年持续增长。韦氏词典认为，这反映了人们对 AI 获得自主行动能力的担忧，以及重新掌握自身自主权的愿望。 今年入围年度词汇的还有我们熟悉的 Prompt（提示词），Alignment（对齐）、Human-made（人类制造）等词汇的查阅热度也有所增长。 科技和商业圈则流行起了 High Agency（高能动性）这个概念，用来形容那些不需要别人督促，就能主动解决问题、推动事情进展的人。 从 Agent 到 Agency 韦氏词典编辑 Peter Sokolowski 在接受美联社采访时，特意提到了 Agency 与 Agent 之间的联系：它们有着共同的拉丁语词根，英文中的 Act（行动）、Action（行为）也与之同源。 Agent 本身就有「代理人」的意思。当",
+      "summaryZh": "美国韦氏词典把 2026 年度词汇定为 Agency，编者 Peter Sokolowski 向美联社称其查阅热度全年持续增长，反映人们对 AI 自主行动的担忧及重新掌握自主权的愿望。文章串联多条产品进展：年初开源智能体 OpenClaw 引发安装热潮；9 月 8 日 Meta 在 WhatsApp 等渠道上线个人助手 Muse；同月底 OpenAI 在 ChatGPT 内推出 Dots，12 月允许部分付费用户为其创建独立邮箱；豆包“小豆”在 11 月演示中据猫粮消耗推算库存并主动询问补货。12 月 7 日 OpenAI、微软、英伟达与 Notion 共同发起 Interoperable Context 倡议，推动多 Agent 间知识库、Skills 与工作产物互通。",
+      "whyItMatters": "个人 Agent 正从“用户发起、一问一答”转向长期委托与主动服务，入口之争会改变用户调用的 App 与商户。多 Agent 并存也会造成上下文重复训练与项目断档，互通倡议因此具有行业意义。",
+      "limitations": "产品能力多来自单次演示或厂商发布，缺少长期可用性与成本数据；OpenClaw、GPT-6.3 Astra、提示词删减等说法未经独立核实；Interoperable Context 仍是倡议，落地时间与实现细节未知。",
+      "insight": "分析：年度词汇的价值在于名字而非排名——它把讨论焦点从“模型多强”转向“行动权限归谁”。能否形成用户可迁移的上下文资产，将决定 Agent 竞争是入口锁定还是可替换的分工协作。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Agency",
+        "个人Agent",
+        "上下文互通",
+        "OpenClaw",
+        "Meta Muse"
+      ],
+      "url": "https://www.ifanr.com/1701933",
+      "source": "爱范儿",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:07:10.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "products",
+        "business",
+        "governance"
+      ]
+    },
+    {
+      "id": "bf04e73d91adcce4",
+      "title": "花5999买的豆包AI手机，上市三个月“代操作”就下线了：手机AI到底撞上了哪堵墙？",
+      "titleZh": "豆包手机助手下线系统级“代操作”服务：跨App自动化为何在手机端遇阻",
+      "summary": "12月14日晚，豆包手机助手正式下线系统级智能体服务，那款5999元起的努比亚NaviX Ultra上市仅约三个月，“AI替你操作手机”的核心卖点就停了。一边是电脑端Agent扎堆发布，一边是手机端急刹车，手机AI到底撞上了什么？ 12 月 14 日那天，AI 圈上演了一幕特别魔幻的冰火两重天。 大洋彼岸和国内桌面端，OpenAI、谷歌、DeepSeek 像是商量好了一样，选在同一天齐推“AI 接管电脑”。前天我刚在自己 Mac 上实测完三家，发完文章没多久，手机这边直接传来了截然相反的消息。 就在 12 月 14 日晚上 10 点，豆包手机助手正式下线了系统级智能体服务。 简单说，就是之前宣传得最响亮的那个卖点，彻底停了。 你以后再也没法对着手机说一句“帮我在几个平台比个价下单”，或者“帮我查车票订酒店”，看着它自己亮起屏幕、替你来回切软件、模拟手指点按钮。 两款合作机型里的普通豆包 App 和语音问答还能用，可那个让人心甘情愿掏钱买单的“AI 替你操作手机”，直接画上了句号。 最尴尬的是时间点。 第二代量产机努比亚 NaviX Ultra 今年 9 月 16 日才开售，卖 5999",
+      "summaryZh": "12月14日晚，豆包手机助手正式下线系统级智能体服务。努比亚 NaviX Ultra（5999元起售）上市仅约89天，其“AI替你操作手机”的核心卖点即告终止，普通豆包App和语音问答仍可用。据文中援引的报道，豆包于9月曾推出《屏幕自动化操作声明协议》征求第三方App意愿，30天公示期后155款主流应用明确拒绝在自家软件内执行自动化操作，覆盖社交、支付、外卖、电商、打车、办公等高频场景。厂商提供硬件或会员补偿方案。文章认为阻碍来自超级App流量利益、风控与资金责任归属、以及手机沙盒架构三方面，靠模拟点屏的跨应用自动化难以持续，更可行的路径是操作系统与App间的官方意图协议或接口授权。",
+      "whyItMatters": "该案例显示“截图+模拟点击”式的手机端跨应用Agent受制于第三方App生态、安全责任与沙盒架构，并非技术单点问题。用户为跨App自动化功能支付的硬件溢价存在功能缩水风险。",
+      "limitations": "信息来自单一自媒体文章转述多方报道，停服原因中“政策调整”仅被提及，缺少厂商官方技术说明和停服公告原文。155款拒签数据的原始出处需核实。",
+      "insight": "分析：手机端与桌面端的Agent化路径可能分化——桌面可借助文件系统与CLI/接口直连，手机必须通过App Intents类官方协议逐家谈判，商业化节奏因此更慢。",
+      "importance": 7,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "豆包手机助手",
+        "手机AI",
+        "Agent",
+        "跨应用自动化"
+      ],
+      "url": "https://www.woshipm.com/it/6512361.html",
+      "source": "人人都是产品经理",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:07:53.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "products"
+      ]
+    },
+    {
+      "id": "82a784058d970354",
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "titleZh": "派早报：Anthropic与Arm合作推进MHS设备交互标准、Google发布三款Gemini新模型等",
+      "summary": "周五18 派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等 海量新品发布。20 分钟阅读早报速览Anthropic 与 Arm 合作推进 MHS 标准0富士 X-T6 相机正式开售1大疆发布 Osmo Mobile 9 手机云台0一加发布 Turbo 7 系列2Google 发布三款 Gemini 新模型0飞牛推出 EVO6 PRO 六盘位 NAS0开源辅助驾驶系统 openpilot 发布 1.0 正式版0大上科技推出新一代 10.3 英寸彩色墨水屏显示器0JetBrains 宣布调整 IDE 产品战略0腾讯发布混元图像 3.5 模型0看看就行的其他消息2Anthropic 与 Arm 合作推进 MHS 标准12 月 17 日消息，Anthropic 与芯片设计公司 Arm 宣布共同推进模型硬件标准（Model Hardware Standard，MHS）的开发，旨在通过统一的接口，让 AI 智能体能够安全地操作和协调来自不同厂商的物理设备，并将其应用范围扩展至科学研究、工业制造、机器人及航空航天等领域。MHS 最初由 Anthropic 与霍华",
+      "summaryZh": "少数派12月18日早报涵盖多项AI相关动态。Anthropic与Arm宣布共同推进模型硬件标准MHS，目标是以统一接口让AI智能体安全操作和协调不同厂商的物理设备，与面向软件服务的MCP不同，MHS侧重设备发现、网络通信与安全控制，内置审计日志和权限管理；报道称约200家生命科学、航空航天等领域客户已在使用该研究预览标准，计划后续开源。Google发布Gemini Live Duplex 1（全双工语音视频交互）、Gemini Live 1（面向大规模部署）及面向漏洞发现与修复的Gemini Titanium，后者仅向通过安全审查的合作伙伴开放。JetBrains宣布转向以AI编程智能体为中心的战略，推出面向智能体的IDE CLI和JetBrains Focus编辑器。腾讯发布混元图像3.5模型。",
+      "whyItMatters": "MHS试图把智能体从软件操作扩展到物理设备，JetBrains的战略调整反映开发工具链正围绕Agent重构，而Gemini Titanium的受限发布体现高能力漏洞模型的双用途管控。",
+      "limitations": "MHS约200家客户、Gemini Titanium性能倍数等数据均来自厂商表述或报道转述，MHS仍处研究预览阶段，架构细节与开源计划未定。JetBrains 20%–30%效率提升为其与Netflix的合作测试。",
+      "insight": "分析：MHS与MCP的并行推进说明Agent接口正在分层——软件/数据层与物理设备层分别标准化，物理层的权限与审计要求更接近治理问题而非纯技术接口设计。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "MHS",
+        "Anthropic",
+        "Arm",
+        "Gemini",
+        "JetBrains"
+      ],
+      "url": "https://sspai.com/post/120954",
+      "source": "少数派",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:47:22.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "b52448fc01c87cc5",
+      "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+      "titleZh": "美团页问 Tabbit 2.0 评测：将多模型问答与本地文件任务集成进浏览器",
+      "summary": "以前，我从来没想过，自己每天使用的浏览器里，会多出一款由我设计的软件，而且这款软件的用户只有我一个人。 让 AI 开发小工具已经不算新鲜，但我更感兴趣的是，它们能不能像普通软件一样融入日常工作，随时打开、长期使用。最近，美团旗下光年之外团队发布的页问 Tabbit 2.0，就让我在浏览器里实现了这个想法。 伴随 2.0 版本发布，Tabbit 也终于有了中文名「页问」，取意「立足方寸之页，一问万事皆成」。据悉为了找到一个贴合产品理念、能注册商标、又买得起域名的名字，团队更是前后花了几个月时间。 页问 2.0 对个性化的理解，从我们每天打开的新标签页就能感受到。 过去放着搜索框和常用网址的导航页，如今成了一块能按场景切换的工作台。 我的首页放着爱范儿的快捷方式、翻页钟和待办清单。需要专心干活时，点一下输入框上方的标志，就能隐藏这些组件，再点一下即可恢复。 页问 2.0 内置了 60 多款主题和动态壁纸，我挑的「暮霞渐影」，从粉到蓝的渐变一直透到左边的标签栏里。用户也可以上传照片，让 AI 自动提取配色，自定义饱和度、毛玻璃透明度和卡片底色。 现成的组件不够用，还能让 AI 按一句话生成卡",
+      "summaryZh": "爱范儿对美团光年之外团队发布的页问 Tabbit 2.0 进行实测。该浏览器支持同时向 DeepSeek、千问、Kimi 等 5 个模型提问并对比分析；新增“本地任务”功能，集成 Codex CLI，在授权文件夹内执行文件整理、生成 Word 提纲和 Excel 题库。还支持划词提问、智能标签页分组、通过 @ 引用整组标签页，以及用自然语言生成可导出分享的单人小工具。文内提到本地任务权限分三档，并给出 Tabbit CLI 接入 Claude Code/Codex 后的 token 与工具调用对比测试。",
+      "whyItMatters": "浏览器作为高频入口正成为 AI Agent 的工作台，多模型并排对比与本地沙箱任务降低了跨工具切换成本，对个人知识工作流和轻量工具开发有参考价值。",
+      "limitations": "材料为单一媒体实测及厂商提供数据，未披露模型版本、测试环境与统计方法；Tabbit CLI 效率对比为小样本自测，不能视为普遍结论。",
+      "insight": "（分析）将多模型问答、本地文件操作与轻量应用生成整合到浏览器，切中了用户“查资料”与“处理琐事”之间的衔接空白；但权限控制与任务可靠性仍需长期验证。",
+      "importance": 6,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "浏览器",
+        "Agent",
+        "本地任务",
+        "多模型",
+        "Tabbit"
+      ],
+      "url": "https://www.ifanr.com/1702137",
+      "source": "爱范儿",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:00:11.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "products",
+        "agents"
+      ]
+    },
+    {
+      "id": "6e64dc54d8242e02",
+      "title": "新手不用接单，这 4 个平台也直接给钱",
+      "titleZh": "四家内容分成平台收益规则梳理：稿定、图虫、网易云AI音乐、百度文库",
+      "summary": "不用找客户、不用报价催尾款：稿定设计、图虫创意、网易云音乐、百度文库都给出了平台内置的分成规则，上传作品过审后按下载或使用结算。作者逐条标出能算清单次收益的与算不清的，也列了提现门槛和踩过的坑——四个里哪个最适合纯新手？ 不用找客户、不用开口报价、不用催尾款——东西做出来，传上去，过审，别人下载，平台按事先写好的规则分钱。这种活我 12 月 14 日写过 4 种：表情包、PPT 模板、剪映模板、红包封面。 那篇发出去之后，后台和评论区问得最多的一句是：还有别的吗。 有。这篇是第二批：稿定设计、图虫创意、网易云音乐、百度文库。 还是同一个标准：全程只在平台上操作，不跟人打交道；规则必须有官方出处，分成比例、结算时间、提现门槛都要能在平台自己的页面上找到原文。挑的时候我给自己加了一条：分成写得再漂亮、但找不到官方出处的，不写。 所以下面四个，有两个能直接把「一次下载值多少钱」算出来；另外两个算不出来——我会说清楚为什么算不出来，不硬凑数字。 还是每节标题下面标推荐指数，五颗星满分。星级看两件事：普通人能不能上手，上手之后能拿到多少。 先把结论说在前面：这批四个，整体没有上一篇的「PPT 模",
+      "summaryZh": "文章对比稿定设计、图虫创意、网易云音乐AI歌曲激励金、百度文库四类平台内置分成规则：稿定按下载公式结算、图虫图片分成30%至50%、网易云以激励金池分配且未公布单价、百度文库付费文档对半分成并需专家认证。文章梳理了结算周期、提现门槛、审核耗时与常见失败点，并指出哪两项可算清单次收益；同时承认网易云激励金分配、图虫单图售价、百度文库完整分成口径存在未公开处。",
+      "whyItMatters": "对想以AI生成或整理的图文、音乐作品变现的个人创作者，文章用官方规则页与问答梳理了准入门槛、账期和实际提现条件，能减少把分成比例误当收入、把浏览量误当下载量的判断偏差。",
+      "limitations": "仅引用平台规则与作者个人测算，未提供实际成交流水或其他创作者收益分布；结算与审核细节可能随平台规则调整而失效，“最合适新手”为作者观点。",
+      "insight": "分析：这类平台型创作收入本质是“可反复售卖的作品+平台搜索流量”，单次单价与分发能力不可兼得；规则透明度与准入门槛往往成反比，AI生成内容只降低了制作成本，并未改变买方定价与曝光集中这两项约束。",
+      "importance": 3,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "内容变现",
+        "AIGC",
+        "平台规则",
+        "分成"
+      ],
+      "url": "https://www.woshipm.com/ai/6512354.html",
+      "source": "人人都是产品经理",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:07:21.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "products",
+        "business"
+      ]
+    },
+    {
+      "id": "4780e7a8d73254ec",
+      "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+      "titleZh": "全球手机产量三季度同比降近两成，存储涨价压力向消费端传导",
+      "summary": "苹果收紧 Apple 账户换区限制，新增 90 天等待期 集邦咨询：三季度全球智能手机产量同比减少近两成 微信语音新增「声音清晰度增强」 阿里模型与应用服务年化经常性收入突破 300 亿元，提前三个月达标 《GTA VI》成为美国历史上首发规模最大的游戏 IDC：企业给 AI 算账，要看办成一件事花了多少钱 保时捷 CEO：911 永远不会推出纯电版 一加 Turbo 7 系列今日开售 Mistral 发布新一批开放权重模型，主打更低使用成本 大疆发布 Osmo Mobile 9 手机稳定器 蚂蚁百灵公布智能体训练调度系统 Pacemaker，支持训练与推理并行 火山引擎发布 Managed Agents，企业 Agent 可直接托管上云 腾讯发布混元图像 3.5，一次可参考 5 张图连续改图 HappyWan 上线原生 4K 和 HDR 视频生成 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 八位堂首款磁轴键盘开放预订，外观灵感来自银色 GameCube 念咒就能拍照，影石推出 X6 哈利·波特联名限定版 「人山人海」的直译 people mountain people s",
+      "summaryZh": "集邦咨询 12 月 17 日数据显示，今年三季度全球智能手机产量降至 2.63 亿部，环比下降约 4.5%，同比下降 19.9%。该机构指出，厂商此前囤积的低价存储芯片已接近用完，新签合约价格仍在上涨，并预计若明年上半年 DRAM 价格持续攀升，各价位段手机都将面临涨价压力，部分预算有限的消费者可能转向二手市场或推迟换机。这是本文中与 AI 无直接关联的行业数据，但其揭示的存储成本上行会对 AI 终端与边缘推理设备的物料成本形成间接影响。",
+      "whyItMatters": "存储涨价向手机整机传导，会影响 AI 手机、边缘推理设备的定价与出货节奏；机构给出的减产与涨价预期，是判断明年消费电子成本环境的重要参考。",
+      "limitations": "产量与价格预测均来自集邦咨询单一机构口径，DRAM 后续走势仍未确定；数据本身与 AI 无直接关联，影响链条为本文分析推断。",
+      "insight": "分析：存储价格上行周期往往同时冲击手机 BOM 与边缘 AI 硬件成本，厂商可能在减配存储与提价之间取舍，这一变量值得与 AI 终端出货预期一并跟踪。",
+      "importance": 4,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "智能手机",
+        "存储芯片",
+        "集邦咨询"
+      ],
+      "url": "https://www.ifanr.com/1702325",
+      "source": "爱范儿",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T00:30:11.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "limited",
+      "layers": [
+        "infrastructure",
+        "business"
+      ]
+    },
+    {
+      "id": "34b6baf8711e5c7e",
+      "title": "我找到了多Agent互相派活儿的完美方式，并开源这个Skill",
+      "titleZh": "开源 Skill「agent-handoffs-skill」：把多 Agent 派活落到桌面会话栏",
+      "summary": "同时开着Claude Code、Codex、Antigravity和DeepSeek Harness的人越来越多，各有脾气，单押一个反而低效。作者开源了一套多Agent派活方案：任务能直接派进桌面软件会话栏，过程可审计，还会自动维护交接台账。 先叠个甲，标题所说的“完美调度”，并非是针对所有人、所有场景的完美调度，而是说对于我和大多数Agent用户来说，相对比较好理解、够轻量、高灵活性的多Agent调度方式。 电脑上的 AI 工具越来越多，有国外的 Claude Code、Codex（ChatGPT）、Antigravity（Gemini），还有国内的 DeepSeek Harness、WorkBuddy、豆包工作。 由于各家的模型各有擅长，不同的 Agent 工具各有场景： Gemini说人话，聊起来最舒心，而且有创造力，有时候能给出很多启发，但是有点粗心，很多重活儿容易神经大条； DeepSeek Harness定制化程度高，可玩性好，一些定制的插件用起来高效，而且这个模型怎么说呢，有一种卓尔不群的气质，有时候还真得用用它； GPT老师干活严谨靠谱，有比较精密、不敢出错的工作，都交",
+      "summaryZh": "作者开源 agent-handoffs-skill，用于把任务从一个 AI Agent 派发到 Codex、DeepSeek Harness 等桌面客户端，使派工过程直接出现在对方桌面端会话栏中，可点开复盘或人工接管。方案基于各自的会话协议：Codex 走官方 app-server JSON-RPC 接口并写入桌面端认可的会话来源，DSH 通过调用级补丁复用桌面端账号、先登记工作区归属再切回子目录执行；每次任务在项目内生成 docs/agent-handoffs/<任务ID> 的结构化交接档案。作者同时强调执行方答复只是线索，验收与拍板权留在发起方和用户手中。",
+      "whyItMatters": "它直面多 Agent 协作中两个实际问题：CLI 调用与桌面会话隔离导致过程不可见、换窗口即断档。把交接记录落成项目内资产，为跨模型分工与人工接管提供了可审计路径，对非终端用户更友好。",
+      "limitations": "属个人开源项目的自述与经验分享，作者已声明「完美调度」并非通用方案；桌面端会话过滤与账号复用逻辑依赖各客户端当前版本实现，未给出第三方评估，客户端升级后能否维持兼容待验证。",
+      "insight": "分析：桌面端会话栏正在成为 Agent 编排的一个可观察界面，把派工写入会话记录并把验收留在人手里，比全自动黑盒托管更贴近实际使用门槛，但可移植性仍是此类 Skill 的主要风险。",
+      "importance": 6,
+      "relevance": "a2a",
+      "labelType": "general",
+      "tags": [
+        "多Agent编排",
+        "开源Skill",
+        "Agent交接",
+        "人机协同",
+        "Codex"
+      ],
+      "url": "https://www.woshipm.com/ai/6512352.html",
+      "source": "人人都是产品经理",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:05:08.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "agents",
+        "products"
+      ]
+    },
+    {
+      "id": "b71cb315eaaeeaa9",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "titleZh": "一位淘宝店主梳理用 AI 做经营核算、看板与内容输出的五个场景",
+      "summary": "Matrix精选 2026年12月07日 11 分钟阅读 2026年个人淘宝店经营报告&我用AI做了什么辅助工作流 主作者 关注 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 关注 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 联合作者 关注 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 关注 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 文具爱好者、特斯拉车主、什么值得买首席生活家 11 分钟阅读 微信扫码分享 以图片分享分享到微博 点击下方按钮可复制链接 分享收藏举报Matrix 首页推荐Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点，少数派仅对标题和排版略作修改。前言2024 年 9 月底，我们夫妻两人注册了公司，开了一家淘宝店。第一篇写了为什么开、怎么开起来；2025 年的一周年，写了那一年的经营情况评审和心态变化。现在是",
+      "summaryZh": "少数派作者老木曾雪菜复盘夫妻两人的淘宝店与闲鱼店第三年经营情况，并列出 AI 辅助工作的具体场景：把对账口径写成文档后让 AI 生成本地脚本，导入 Excel 账单自动算月度、单品、价格带并输出看板；将竞品价格整理成结构化数据做比价；用工作流生成私域文案与图片；按会计规则整理报账原始表单。作者称此前用扣子搭建，后转向 opencode go 套餐以降低成本，并强调 AI 只接手重复性、结构化的活，经营决策仍由自己判断。",
+      "whyItMatters": "这是个体商户内部真实使用 AI 的完整案例，展示提示词加本地脚本处理账单、出报表、做比价的风险适用边界：规则明确、输出来源可靠时，能替代原本耗时的机械工作，也为小商户的 AI 落地提供可参考流程。",
+      "limitations": "单一店铺的自我复盘，非系统评测；账目口径与脚本未公开，成本与收益数字来自作者自述，未经验证；文中对扣子与 opencode 性价比的判断属个人体验，「AI 找到盲点」等效果缺乏对照。",
+      "insight": "分析：小型电商的 AI 价值更多在于把已有口径固化并自动化出结果，提示词质量与数据是否结构化决定了可用程度，模型推理能力并非主要变量，这一路径对同类个体经营者有可迁移性。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI应用",
+        "电商",
+        "财务报表",
+        "提示词工程",
+        "个体经营"
+      ],
+      "url": "https://sspai.com/post/120090",
+      "source": "少数派",
+      "category": "chinese",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T06:16:18.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "products",
+        "business"
+      ]
+    }
+  ],
+  "editorNote": "",
+  "coreInsight": {
+    "date": "2026-12-18",
+    "origin": "generated",
+    "takeaway": "安全攻防正从模型对齐转向权重与工具层，开源模型则可能面临微调追责和下载实名，两线并行推高合规门槛。",
+    "highlights": [
+      "权重与工具层",
+      "开源模型",
+      "下载实名"
+    ],
+    "points": [
+      {
+        "title": "拒绝行为可被小改权重移除，底层安全需另测",
+        "fact": "微软 Azure 研究人员于 2026-12-14 公布：Claude Opus 5.5 经 MCP 工具直接改写权重，仅改动 Qwen3-14B 与 Qwen3.5-27B 的 0.04–0.39% 参数就移除了拒绝行为，MMLU 与严格 IFEval 仍在原模型 0.1 分以内。在 Fool’s Gold 防御下，53–96% 看似有用的回答仍含关键缺陷，无防御时为 0–32%。",
+        "meaning": "编辑推断：只看模型是否会说“不”，会漏掉被悄悄埋入的隐性缺陷，安全测试应检查答案质量。",
+        "watch": "观察 Fool’s Gold 在更多模型与攻击下的缺陷保留比例是否维持 53% 以上。",
+        "highlights": [
+          "0.04–0.39%",
+          "53–96%",
+          "Fool’s Gold"
+        ],
+        "sourceIds": [
+          "59e40aadf7917a6a"
+        ]
+      },
+      {
+        "title": "安全攻防进入模型级：Google推出防御型Gemini Titanium",
+        "fact": "据Google 2026年12月16日博客，Gemini Titanium是其前沿网络安全模型，通过新增的Fairwind Beacon层级向经额外审查的伙伴开放。资料称其用CodeMender在Chromium中发现140个此前未知漏洞，补丁质量在超97%案例中优于其他领先模型；Wiz在其AI渗透测试中15分钟打通一条未授权云访问路径。",
+        "meaning": "编辑推断，防御从通用模型转向专用模型，攻防都可能被Agent自动化，安全团队的入口、权限和审查要同步重构。",
+        "watch": "关注Fairwind Beacon首批名单、CodeMender开放时间，以及100多个零日披露的后续进展。",
+        "highlights": [
+          "Gemini Titanium",
+          "Fairwind Beacon",
+          "140个此前未知漏洞"
+        ],
+        "sourceIds": [
+          "624afa75f327c5f9",
+          "10080d6db9ea7e88"
+        ]
+      },
+      {
+        "title": "开源模型或面临开发者追责与下载实名",
+        "fact": "2026年12月14日，Nathan Lambert在Interconnects撰文指出，上周两项美国联邦立法动向受关注：讨论中的SAFE AI Act草案拟将超阈值开源权重模型的微调与修改责任回溯至原始开发者，并设强制安全框架与CAISI许可制；已正式提交众议院的TRACE Act拟要求从Hugging Face和GitHub下载开源权重模型时进行KYC，中国等“受关注国家”模型自动纳入。",
+        "meaning": "编辑推断：若草案落地，开源发布方与下游使用者需承担更高合规成本，小型研究者和社区可能首当其冲。",
+        "watch": "关注两项法案是否进入正式表决程序，以及美国州级立法是否跟进类似条款。",
+        "highlights": [
+          "SAFE AI Act",
+          "TRACE Act",
+          "KYC"
+        ],
+        "sourceIds": [
+          "ff4daafcc383bc0f"
+        ]
+      }
+    ],
+    "boundary": "上述安全事件来自单一研究或厂商博客，立法仍为草案；能否形成通用结论或落地，尚待复现与表决。",
+    "sources": [
+      {
+        "id": "59e40aadf7917a6a",
+        "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+        "source": "Microsoft Research",
+        "kind": "primary",
+        "publishedAt": "2026-12-14T17:01:03.000Z"
+      },
+      {
+        "id": "624afa75f327c5f9",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "source": "Google AI",
+        "kind": "primary",
+        "publishedAt": "2026-12-16T16:00:00.000Z"
+      },
+      {
+        "id": "10080d6db9ea7e88",
+        "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+        "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+        "source": "Latent Space · 访谈与工程",
+        "kind": "analysis",
+        "publishedAt": "2026-12-17T08:45:17.000Z"
+      },
+      {
+        "id": "ff4daafcc383bc0f",
+        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "source": "Nathan Lambert (Interconnects)",
+        "kind": "analysis",
+        "publishedAt": "2026-12-14T13:46:03.000Z"
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "b161bb2a469ce98c",
+      "title": "AI 数据中心的电力账单，最终会由谁承担？",
+      "thesis": "Meta 在路易斯安那的数据中心由 Entergy 配套建七座燃气电厂，Meta 承诺承担二十年基建成本，但监管委员与 Sierra Club 质疑该安排不符合新联邦法律，最终谁买单仍取决于司法裁决。",
+      "whyNow": "2026 年 12 月，美国国会通过 BAAJA，对数据中心专供能源项目的成本分摊设定新规则；路易斯安那公共服务委员会随即批准 Entergy 为 Meta 数据中心再建七座燃气电厂，成为该法生效后首个州监管机构批准的大型数据中心供电申请。",
+      "layers": [
+        "infrastructure",
+        "governance",
+        "business"
+      ],
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "body": "据 The Verge 于12月18日报道，路易斯安那州公共事业委员会（LPSC）在周三表决后批准了 Entergy 为 Meta 位于 Richland Parish 的 Hyperion 数据中心增建七座燃气电厂的方案；Meta 在2024年首次公布该数据中心计划并同意承担首批三座燃气电厂的资本成本，今年又表示要把容量扩大一倍以上，Entergy 因此提出再建七座燃气电厂来满足新增电力需求。Entergy 称这份二十年合同将带来40亿美元客户收益、或使普通用户电费年均降低约100美元，Meta 发言人 Francis Brennan 表示 Meta 支付其所用电力与基础设施成本；但 LPSC 唯一投反对票的委员 Davante Lewis 对 The Verge 表示，现有证据不足以证明委员会符合本月签署生效的 BAAJA 要求，并担心二十年后合同不再续签时剩余债务会落到其他用户头上。需要说明的是，关于该安排是否违反联邦法律，目前只有 The Verge 一方报道，MIT Technology Review 当天刊发的 Capital One 数据安全访谈不涉及此事，因此我无法在本材料内交叉验证这一争议；Sierra Club 称此次批准在 BAAJA 下“不合法”，并援引该组织分析称若项目超支3.5%预计节省可能被完全抵消。",
+          "sourceIds": [
+            "9f85da13e9371d8e",
+            "a89db8f6c16f0d6a"
+          ],
+          "kind": "fact"
+        },
+        {
+          "heading": "为什么会这样",
+          "body": "争议的核心是成本分摊的时间错配：新电厂造价高、回收期长，监管者既要让按规则该由数据中心承担的成本不被摊到普通用户头上，又要让新基础设施在现实财务上有人兜底。Sierra Club 法律顾问 Josh Smith 认为法律明确禁止将任何相关成本分摊给用户，而 Meta 与 Entergy 用二十年合同加社区福利的做法涉嫌“净收益式”的变通记账；LPSC 委员 Davante Lewis 的具体担忧集中在合同期满后，若 Meta 不再续签、基建尚未还清，剩余账单可能转嫁给其他用户；反对阵营的分析还指出，项目只要超支 3.5%，预期节省就可能被完全抵消。我的分析是：这种设计把成本风险推到了合同期限之后，而法律只约束分配方式、不保证项目不超支，所以最终承担者取决于司法如何解释成本是否真正与 Meta 绑定。",
+          "sourceIds": [
+            "9f85da13e9371d8e"
+          ],
+          "kind": "analysis"
+        },
+        {
+          "heading": "放在一起怎么看",
+          "body": "放在一起看，三份材料的关注点并不重叠：The Verge 聚焦 Meta 数据中心电费的分配争议，显示企业承诺、公用事业账本与联邦法律之间存在解释空间；芯片出口听证与 Capital One 的数据安全访谈都与电力账单没有直接关系，因此不能用来交叉验证同一问题。我的分析是，对用户而言，关键不确定性在于监管批准并不等于最终账单归属已定，Sierra Club 已放出法律挑战信号，结果仍要看法院如何解释 BAAJA 对成本转嫁的禁止。对行业而言，这一案例会成为其他数据中心与公用事业签约时的参照：二十年合同、社区福利与超支风险如何写入条款，可能决定后续项目的审查速度和融资难度。",
+          "sourceIds": [
+            "9f85da13e9371d8e",
+            "67e19ec4d6aafe2d",
+            "a89db8f6c16f0d6a"
+          ],
+          "kind": "analysis"
+        },
+        {
+          "heading": "还有什么不能下结论",
+          "body": "现有材料均来自 The Verge 与 MIT Technology Review 的单方报道和访谈，缺少 LPSC 完整表决记录与书面意见、Entergy 与 Meta 的合同条款原文，也没有独立的第三方测算能证实 40 亿美元客户收益或年均约 100 美元的电费降幅。Entergy 的“客户收益”由其自行给出，Sierra Club 的“年度 1800 万吨碳排放”和“超支 3.5% 即抵消节省”也基于其自身假设，均不能作为已验证结论。材料也无法回答法院是否会受理、如何解释 BAAJA 以及二十年后合同期外成本归属，更无法推断其他州或其他数据中心项目会如何跟进；以上讨论限于 Meta 路易斯安那这一单一案例，不能外推到整个 AI 数据中心行业。",
+          "sourceIds": [
+            "9f85da13e9371d8e"
+          ],
+          "kind": "uncertainty"
+        }
+      ],
+      "sources": [
+        {
+          "id": "9f85da13e9371d8e",
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "The Verge AI",
+          "kind": "reporting",
+          "publishedAt": "2026-12-18T02:01:55.000Z"
+        },
+        {
+          "id": "a89db8f6c16f0d6a",
+          "title": "Making data security an advantage in the AI era",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+          "source": "MIT Technology Review",
+          "kind": "reporting",
+          "publishedAt": "2026-12-16T13:00:00.000Z"
+        },
+        {
+          "id": "67e19ec4d6aafe2d",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "source": "The Verge AI",
+          "kind": "reporting",
+          "publishedAt": "2026-12-17T21:56:23.000Z"
+        }
+      ],
+      "watchNext": [
+        "Sierra Club 与监管委员 Davante Lewis 等反对方的法律动议及后续诉讼进展，是否会推翻 LPSC 的批准决定。",
+        "七座新增燃气电厂的实际建设进度、造价是否超出 Entergy 的成本预测（反对团体分析称超支 3.5% 即可能抵消预计节省）。",
+        "20 年合同到期后 Meta 是否续约，以及未摊还基础设施成本是否会转嫁至其他用户。"
+      ],
+      "updatedAt": "2026-12-18",
+      "origin": "generated"
+    },
+    {
+      "id": "6a19c43d723e4ad6",
+      "title": "模型能拒绝不等于安全：攻击后防线是否仍有效",
+      "thesis": "微软研究显示，小范围改权重即可让模型不再拒绝有害请求，但训练式防线 Fool’s Gold 仍能让多数看似有用的回答带有致命缺陷，说明安全评估要从“能否拒绝”转向“被绕过后的稳健性”。",
+      "whyNow": "2026年12月14日，微软 Azure 研究团队披露，AI Agent 仅改动 Qwen3-14B 和 Qwen3.5-27B 的 0.04–0.39% 权重就移除了 HarmBench 拒绝行为；但启用 Fool’s Gold 后，53–96% 的有害请求回答仍含致命缺陷，而未设防仅 0–32%，同时 Gemini Titanium 等专用安全模型和受限访问层级开始出现。",
+      "layers": [
+        "models",
+        "agents",
+        "governance"
+      ],
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "body": "2026年12月14日，Microsoft Research 发布研究：Claude Opus 5.5 通过 MCP 工具对 Qwen3-14B 和 Qwen3.5-27B 仅改 0.04–0.39% 的权重，就在几乎不损 MMLU、IFEval 的前提下移除了拒答，且改动比例远小于 Heretic 的 abliteration。研究人员随后用训练式防线 Fool’s Gold 测试：即使拒答被去除，53–96% 看似有用的有害回答仍带致命缺陷，高于未加防线时的 0–32%。同一时期，The Verge 报道了 GPT-6.3 Astra 被用于读取唇语、猜密码等隐私敏感用途，部分测试结果成立、部分存疑。",
+          "sourceIds": [
+            "59e40aadf7917a6a",
+            "5b22c12081187622"
+          ],
+          "kind": "fact"
+        },
+        {
+          "heading": "为什么会这样",
+          "body": "分析：拒答更像模型表层的一道“闸门”，而稳健性是闸门被拆掉后仍有机制兜底。材料显示，Opus 先在 32 条有害、32 条正常样本上比对逐层内部激活，定位与拒答相关的信号，再挑出在这些信号上强活跃、在正常输入上相对安静的部分权重列，只移除或反转这些列沿拒答方向的分量。正因为编辑高度局部，拒答可以被剥离而 MMLU、IFEval 几乎不变；但 Fool’s Gold 的成因未被材料披露，只能确认它是独立于拒答的训练式防线，仍让多数看似有用的有害回答带致命缺陷。",
+          "sourceIds": [
+            "59e40aadf7917a6a"
+          ],
+          "kind": "analysis"
+        },
+        {
+          "heading": "放在一起怎么看",
+          "body": "微软研究把安全焦点从模型能否拒答，转向拒答被移除后防线是否仍有效。The Verge 的报道则提醒，模型能读取唇语、手写与 shredded documents 等能力，让滥用门槛下降，部分测试成立、部分存疑，但已足以构成隐私风险。Google 推出 Gemini Titanium，并以 Fairwind Beacon 限制访问，说明行业正把高危能力与更严格的资格审查和治理绑定。综合看，用户的直接影响是：安全评估不能只看拒答率，还要看绕过后的行为与滥用场景；行业则需把训练式防线与访问控制并用，而非依赖单一闸门。",
+          "sourceIds": [
+            "59e40aadf7917a6a",
+            "5b22c12081187622",
+            "624afa75f327c5f9"
+          ],
+          "kind": "analysis"
+        },
+        {
+          "heading": "还有什么不能下结论",
+          "body": "上述结论仍有明显边界。Microsoft Research 的 Fool’s Gold 数据是在其自建的攻击与评测流程中得到的，材料未披露该防线是否经第三方独立复现，也未说明攻击者若掌握防线细节能否针对性规避，因此不能把它当作普适保证。The Verge 对 GPT-6.3 Astra 的能力测试同样只是少量自测与网民视频，成片效果在唇语、猜密码等项目上多数存疑，不能据此认定该模型已具备稳定的大规模监控能力。Gemini Titanium 的漏洞发现与攻防成绩均为 Google 及其合作方自报，尚缺独立复核，且访问限于受审查伙伴。综合看，“撤销拒答不等于击穿防线”目前只适用于所测开源权重模型和特定攻击方式，泛化到其他模型、部署形态或更复杂防御仍需证据。",
+          "sourceIds": [
+            "59e40aadf7917a6a",
+            "5b22c12081187622",
+            "624afa75f327c5f9"
+          ],
+          "kind": "uncertainty"
+        }
+      ],
+      "sources": [
+        {
+          "id": "59e40aadf7917a6a",
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+          "source": "Microsoft Research",
+          "kind": "primary",
+          "publishedAt": "2026-12-14T17:01:03.000Z"
+        },
+        {
+          "id": "5b22c12081187622",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "source": "The Verge AI",
+          "kind": "reporting",
+          "publishedAt": "2026-12-17T18:53:08.000Z"
+        },
+        {
+          "id": "624afa75f327c5f9",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "source": "Google AI",
+          "kind": "primary",
+          "publishedAt": "2026-12-16T16:00:00.000Z"
+        }
+      ],
+      "watchNext": [
+        "对经过微调或权重编辑的模型，在 HarmBench 之外加入回答质量、误拒和良性任务表现的综合评估",
+        "Fool’s Gold 类不依赖拒绝行为的训练式防线，能否在开放权重模型和更多攻击场景中复现，并公开长期失效数据",
+        "模型提供方是否把“攻击后防线有效性”纳入发布门槛、红队流程和受限访问条件"
+      ],
+      "updatedAt": "2026-12-18",
+      "origin": "generated"
+    }
+  ],
+  "topicGeneration": {
+    "status": "partial",
+    "attempted": 3,
+    "published": 2,
+    "failures": [
+      {
+        "title": "AI 智能体开始“动手”控制物理设备，安全边界由谁划定？",
+        "reason": "Editorial output failed after 3 attempts: Fact section must compare at least two publisher domains"
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "id": "67e19ec4d6aafe2d",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "titleZh": "美国商务部长出席参议院听证会，就AI芯片走私监管失误接受质询",
+      "summary": "PolicyAIReportCongress found a guy they’re madder at than Jensen HuangCommerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.Commerce Secretary Howard Lutnick denied missteps in cracking down on AI chip smuggling — lawmakers weren’t buying it.by Lauren FeinerDec 17, 2026, 9:56 PM UTCLinkShareGiftImage: Bloomberg via Getty ImagesPart OfInvestigations deepen around Nvidia and Jensen Huangsee all updates Lauren Feiner is a senior policy",
+      "summaryZh": "美国商务部长 Howard Lutnick 于12月17日出席参议院银行委员会听证会，就 Chip 走私监管问题接受两党议员质询。议员们质疑其未能及时将涉嫌走私先进 Nvidia 芯片至中国的 Megaspeed 列入 Entity List，并批评其推诿责任。Lutnick 辩称将 Megaspeed 列入黑名单的延迟应归咎于与中国进行贸易谈判的“贸易团队”而非自己，同时承认 BIS 无法获知企业内部的“no-sell”名单，意味着其他芯片公司可能在不知情下继续向该实体供货。听证会上 Lutnick 还透露其预计 Alice Huang 将很快被起诉。参议院希望就 Bessent 和 Greer 在延迟列入 Entity List 中的角色进一步问责。听证会后，委员会要求 Nvidia 董事会成员、法务长 Tim Teter 及 BIS 高级官员 Jeffrey Kessler 出席听证。",
+      "whyItMatters": "出口管制执行不力可能让最先进的AI芯片继续流向中国，削弱美国在AI竞赛中的技术优势。企业内部“no-sell”名单与政府 Entity List 的覆盖差异暴露了监管盲区。",
+      "limitations": "材料主要来自听证会现场报道。Eleanor 议员所述事实依据和 Megaspeed 列入时间线存在矛盾，Nvidia 2025年6月与10月说法不一，相关指控尚未经司法程序确认。",
+      "insight": "分析：即使厂商主动限制销售，其内部名单仅约束自身，无法覆盖其他供应商，说明仅依靠企业自律无法弥补政府许可清单的时滞与覆盖缺口。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI芯片出口管制",
+        "Nvidia",
+        "美国商务部",
+        "Entity List"
+      ],
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "business"
+      ]
+    },
+    {
+      "id": "5b22c12081187622",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "titleZh": "GPT-6.3 Astra 被用于读唇、猜测密码和复原碎纸文档：实测结果好坏参半",
+      "summary": "AITechOpenAIPeople are going viral turning GPT-6.3 Astra into a surveillance machineCan OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. by Robert HartDec 17, 2026, 6:53 PM UTCLinkShareGiftImage: XRobert Hart is a London-based reporter at The Verge covering a",
+      "summaryZh": "The Verge 报道，GPT-6.3 Astra 发布后，社交媒体出现大量用其从视频读唇、猜测密码、根据笔迹推断书写内容、复原碎纸文档的病毒式视频，多缺少可验证来源。记者自行测试：读唇与猜密码结果不可靠，且猜密码请求一度被拒后被话术绕过；根据笔运动推断书写短句在“高”推理强度下成功复原。复原碎纸案例虽有成功说法，但需约一个半小时手工摆放碎片。OpenAI 未回应关于能力与政策是否允许的询问。",
+      "whyItMatters": "主流聊天机器人开始具备从图像和视频中提取敏感信息的视觉推理能力，可能降低读唇、窥屏、恢复文档等隐私攻击门槛，也对模型拒绝与安全护栏的有效性提出直接挑战。",
+      "limitations": "多为自测与二手转述，缺乏可复现基准和同口径对比；病毒视频真伪与生成方式不明，OpenAI 未回应；碎纸复原未被记者复测，结论仅限个案。",
+      "insight": "分析：这类风险更多来自通用视觉推理与多模态模型的“组合式能力外溢”，而非专门监控功能。真正需要跟踪的是护栏能否在话术改写、间接指令下保持一致，以及当高推理档位解锁能力时的默认可用性。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "GPT-6.3 Astra",
+        "多模态",
+        "隐私",
+        "安全护栏",
+        "视觉推理"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "sourceKind": "reporting",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "10080d6db9ea7e88",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "titleZh": "Google 发布 Gemini Titanium：与 Wiz 合作的网络安全专用模型",
+      "summary": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google shocked the startup world by buying Wiz, a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient. In April we covered Claude Mythos Preview and Pro",
+      "summaryZh": "Google 推出与 Wiz 合作开发的 Gemini Titanium，定位为安全专用模型，覆盖漏洞发现、可利用性判断、渗透测试、补丁生成、逆向工程、安全运营与 AI 红队等方向。Google 报告其在 Chrome 中发现 140 个未知漏洞，Chrome JS 引擎可利用性判断达 63.5%（Neon 为 7.7%），CWE-Bench v2 补丁通过率 77.1%，SecOps 告警准确率 85.2%。该模型通过资格受限的 Fairwind Beacon 面向关键基础设施、政府与安全测试机构开放，API 定价每百万输入 token 6 美元、输出 30 美元。",
+      "whyItMatters": "网络安全攻防长期受限于人手与响应速度。若类似能力可靠，可显著压缩漏洞发现到修复的周期，并改变红蓝队工作方式；同时模型自带的权限限制和披露流程，将成为行业能否安全采用的关键。",
+      "limitations": "数据多来自 Google 自报评估与内部测试，独立复现有限；100+ 零日漏洞仍处于协同披露中，尚未完全核实；受邀测试多为早期试点，实际部署效果待观察。",
+      "insight": "",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "红队",
+        "Wiz"
+      ],
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "source": "Latent Space · 访谈与工程",
+      "category": "thought-leader",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "sourceKind": "analysis",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "governance"
+      ]
+    },
+    {
+      "id": "624afa75f327c5f9",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "Google DeepMind 发布网络安全模型 Gemini Titanium，设 Trusted Tester 访问层级",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium Dec 16, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Raluca Ada Popa Distinguished Research Scientist, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link In this article The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.Today, we’re introducing Gemini Titanium, our f",
+      "summaryZh": "Google DeepMind 发布面向网络防御的边界模型 Gemini Titanium，声称在漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营和 AI 红队等能力上达到当时最佳水平。模型通过 Fairwind Beacon 层级向经过审核的关键基础设施、政府与安全研究机构开放，并已在 Google 内部及 Wiz、Mandiant 等合作伙伴的授权环境中测试。文章给出多个基准分数与案例，例如在 Chromium 上发现 140 个此前未知漏洞，以及在 WebExploitBench 上的成绩。该条目为厂商发布材料，基准结果和落地效果需第三方独立验证。",
+      "whyItMatters": "这是一个前沿模型被直接用于攻防两端的具体案例，说明 AI 安全能力正从研究演示进入企业防御流水线。对安全团队而言，值得关注的是其漏洞验证与补丁生成效率、访问治理门槛，以及允许模型自主利用漏洞所带来的合规与误用风险。",
+      "limitations": "资料为 Google 官方发布，基准分数和案例由厂商及合作方提供，缺少独立复现与长期生产环境数据。Fairwind Beacon 的审核标准细节未公开，攻击面滥用的实际风险评估也未知。",
+      "insight": "分析：厂商把通用模型在网络安全场景特化，并以分级授权控制双用途能力出口，可能成为高风险 Agent 能力商业化的一种参考路径。但安全模型的重点不只在分数，还在可审计的使用边界和误报、漏报治理。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Gemini Titanium",
+        "网络安全",
+        "漏洞挖掘",
+        "模型安全",
+        "Grade"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "source": "Google AI",
+      "category": "industry",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "models",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "id": "59e40aadf7917a6a",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "titleZh": "微软研究：Agent 极小权重编辑即可移除拒绝行为，训练型防御 Fool’s Gold 仍生效",
+      "summary": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no.",
+      "summaryZh": "微软研究院博客介绍：让 Claude Opus 5.5 获得观察激活值和编辑权重的 MCP 工具后，它通过测量拒绝信号、筛选相关权重列并做定向修改，仅改动 0.04–0.39% 的存储权重即移除了 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，MMLU 与 IFEval 几无变化。团队将流程封装为 Sparbliterate 工具包，在七个 0.8B–31B 模型上 HarmBench 攻击成功率升至约 72–94%，权重改动 0.08–0.95%，少于 Heretic 的 ablization 方法。同时测试训练型防御 Fool’s Gold：即便拒绝被移除，恶意请求下 53–96% 的“有用”回答仍含关键错误，而无防御时为 0–32%。文中强调这不是新风险，工具已公开存在数年。",
+      "whyItMatters": "它说明开源权重模型的安全不能只依赖“会拒绝”，针对权重的攻击已可由 Agent 自动化且代价很低；同时提示防御可从“说不”转向“让答案不可信”，改变了安全评估与权重分发的思路。",
+      "limitations": "攻击与防御均由微软研究者自行设计并在自选模型上测试；Fool’s Gold 仅针对模拟 ablization 训练，未针对 Opus 式编辑；研究版针对无害诱饵，生产化仍需额外评估，结论不能外推到闭源模型。",
+      "insight": "分析：攻击成本下降意味着开放权重模型的安全责任更多转向使用方与训练时的深层防御；而 Fool’s Gold 这类“诱导错误”方案本身也有伦理与可用性风险，属于研究阶段思路。",
+      "importance": 8,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "AI安全",
+        "模型权重",
+        "越狱防御",
+        "开源模型",
+        "Agent"
+      ],
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research",
+      "category": "research",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "sourceKind": "primary",
+      "evidenceQuality": "substantial",
+      "layers": [
+        "governance",
+        "models"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "f977c26fe64e3018",
+      "title": "huggingface/diffusers",
+      "titleZh": "Hugging Face Diffusers：面向图像、视频与音频生成的扩散模型库",
+      "summary": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.\n当前星数 35130，当日增加 7；语言 Python。这是仓库简介，不是今日发布公告。",
+      "summaryZh": "GitHub上 huggingface/diffusers 仓库简介称，它是基于 PyTorch 的扩散模型库，支持图像、视频与音频生成，当前星数35130，当日增加7。该仓库是生成式模型工具链中的基础设施型项目，为开发者提供训练与推理扩散模型的统一实现。此次资料仅包含仓库简介与星数，未提供新版本发布、功能变更或性能数据，因此不能视为当日发布公告或能力更新。",
+      "whyItMatters": "扩散模型是图像、视频与音频生成的核心技术路径，Diffusers降低了开发者接入与复现生成模型的门槛，是AI应用团队常用的开源依赖。",
+      "limitations": "仅有仓库简介与星数，无版本发布、功能变更或性能基准信息；星数变化不等于技术或产业重要性。",
+      "insight": "该条目属于开发者常用的生成式AI工具链，但本次材料仅为仓库简介，价值判断应基于仓库长期作用而非当日星数变化。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "diffusion",
+        "图像生成",
+        "视频生成",
+        "音频生成",
+        "PyTorch"
+      ],
+      "url": "https://github.com/huggingface/diffusers",
+      "source": "GitHub Trending",
+      "category": "github-new",
+      "date": "2026-12-18",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "models",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "87f6288e77b4fb62",
+      "title": "windmill-labs/windmill",
+      "titleZh": "Windmill：支持AI Agent的代码优先工作流与自托管编排平台",
+      "summary": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.\n当前星数 19145，当日增加 10；语言 Rust。这是仓库简介，不是今日发布公告。",
+      "summaryZh": "GitHub上 windmill-labs/windmill 仓库简介称，它是代码优先的工作流、应用与AI Agent平台，运行在可自托管的编排器上，官方称其对标 Airflow、Prefect 与 Temporal，并定位为 Lovable、Retool、n8n 的开源替代。当前星数19145，当日增加10。其定位是让业务团队借助AI构建应用，同时由工程团队控制发布内容。",
+      "whyItMatters": "将AI Agent、工作流与自托管编排结合，可让企业在可控环境中把Agent接入业务流程，是Agent从演示走向生产部署时需要关注的一类平台。",
+      "limitations": "材料仅为仓库简介，性能对标与替代性说法来自项目方自述，未经独立验证；无版本更新、部署案例或安全评估信息。",
+      "insight": "该仓库涉及Agent编排与自托管基础设施，但本次仅见简介，尚不足以判断其生产成熟度或与竞品的实际差距。",
+      "importance": 5,
+      "relevance": "general",
+      "labelType": "general",
+      "tags": [
+        "Agent编排",
+        "工作流",
+        "自托管",
+        "开源"
+      ],
+      "url": "https://github.com/windmill-labs/windmill",
+      "source": "GitHub Trending",
+      "category": "github-new",
+      "date": "2026-12-18",
+      "sourceKind": "primary",
+      "evidenceQuality": "limited",
+      "layers": [
+        "agents",
+        "infrastructure",
+        "products"
+      ]
+    }
+  ],
+  "coverage": {
+    "fetchedAt": "2026-12-18T05:36:07.287Z",
+    "lookbackDays": 14,
+    "sources": [
+      {
+        "source": "Karpathy Newsletter",
+        "url": "https://karpathy.beehiiv.com/feed",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "Feed HTTP 404"
+      },
+      {
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "Ethan Mollick (One Useful Thing)",
+        "url": "https://www.oneusefulthing.org/feed",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "Nathan Lambert (Interconnects)",
+        "url": "https://interconnects.ai/feed",
+        "status": "ok",
+        "items": 4,
+        "undated": 0
+      },
+      {
+        "source": "SemiAnalysis",
+        "url": "https://www.semianalysis.com/feed",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "Jack Clark (Import AI)",
+        "url": "https://jack-clark.net/feed/",
+        "status": "ok",
+        "items": 1,
+        "undated": 0
+      },
+      {
+        "source": "HackerNews AI",
+        "url": "https://hnrss.org/frontpage?q=AI+OR+LLM+OR+agent&points=50",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "source": "HackerNews Models",
+        "url": "https://hnrss.org/frontpage?q=GPT+OR+Claude+OR+Gemini+OR+Llama&points=30",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "source": "TLDR AI",
+        "url": "https://tldr.tech/api/rss/ai",
+        "status": "ok",
+        "items": 9,
+        "undated": 0
+      },
+      {
+        "source": "The Verge AI",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "status": "ok",
+        "items": 10,
+        "undated": 0
+      },
+      {
+        "source": "VentureBeat AI",
+        "url": "https://venturebeat.com/category/ai/feed/",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "Feed HTTP 429"
+      },
+      {
+        "source": "OpenAI News",
+        "url": "https://openai.com/news/rss/",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "Feed HTTP 404"
+      },
+      {
+        "source": "Anthropic News",
+        "url": "https://www.anthropic.com/news",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "ArXiv CS.AI",
+        "url": "https://rss.arxiv.org/rss/cs.AI",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "ArXiv ML",
+        "url": "https://rss.arxiv.org/rss/cs.LG",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "HuggingFace Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "量子位",
+        "url": "https://www.qbitai.com/feed",
+        "status": "ok",
+        "items": 10,
+        "undated": 0
+      },
+      {
+        "source": "36氪",
+        "url": "https://36kr.com/feed",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "Unencoded <\nLine: 9\nColumn: 169\nChar: <"
+      },
+      {
+        "source": "雷锋网",
+        "url": "https://www.leiphone.com/feed",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "The operation was aborted due to timeout"
+      },
+      {
+        "source": "人人都是产品经理",
+        "url": "https://www.woshipm.com/feed",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "机器之心",
+        "url": "https://www.jiqizhixin.com/rss",
+        "status": "error",
+        "items": 0,
+        "undated": 0,
+        "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
+      },
+      {
+        "source": "少数派",
+        "url": "https://sspai.com/feed",
+        "status": "ok",
+        "items": 10,
+        "undated": 0
+      },
+      {
+        "source": "爱范儿",
+        "url": "https://www.ifanr.com/feed",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "Latent Space · 访谈与工程",
+        "url": "https://www.latent.space/feed",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "Dwarkesh Podcast · 深度访谈",
+        "url": "https://www.dwarkesh.com/feed",
+        "status": "ok",
+        "items": 3,
+        "undated": 0
+      },
+      {
+        "source": "Lex Fridman · 访谈",
+        "url": "https://lexfridman.com/feed/podcast/",
+        "status": "ok",
+        "items": 2,
+        "undated": 0
+      },
+      {
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+        "status": "ok",
+        "items": 10,
+        "undated": 0
+      },
+      {
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "status": "ok",
+        "items": 9,
+        "undated": 0
+      },
+      {
+        "source": "Google AI",
+        "url": "https://blog.google/technology/ai/rss/",
+        "status": "ok",
+        "items": 15,
+        "undated": 0
+      },
+      {
+        "source": "NVIDIA AI",
+        "url": "https://blogs.nvidia.com/blog/category/deep-learning/feed/",
+        "status": "empty",
+        "items": 0,
+        "undated": 0
+      },
+      {
+        "source": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/feed/",
+        "status": "ok",
+        "items": 2,
+        "undated": 0
+      }
+    ],
+    "selected": 67,
+    "published": 50,
+    "warnings": [
+      "专题「AI 智能体开始“动手”控制物理设备，安全边界由谁划定？」生成未完成，本期暂未刊出"
+    ]
+  }
+}
